@@ -1,0 +1,73 @@
+# Brief: Proofreading and translating *Kitzur Tzitzat Novel Tzvi* (Odessa 1867)
+
+You are working on the Open Seforim reader for Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi* (Odessa: M. A. Belinson, 1867; based on Jacob Emden's 1757 edition of David Meldola's 1737 abridgement of Sasportas's dossier from 1665–1668).
+
+Repository: `C:\Users\ezrab\Ezra Brandt\Claude\judaica\tzitzat-novel-tzvi` (`REPO`).
+Shared corpora: `C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\sefaria\`.
+Corpus search tool: `py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\tools\corpus_find.py" "<phrase>" [--in Tanakh|Bavli|...] [--loose]`.
+Bible reference checker: `py -3.13 -m oskit.verses check <file>`.
+
+Use `py -3.13 -I` for Python (never `python`). Do **not** run `git` or `scripts/build_site.py` from a translation unit subagent.
+
+---
+
+## 1. Proofread the Hebrew (`data/he/pNNN.txt`)
+
+- **Draft:** `REPO\data\he_raw\pNNN.txt` (Kraken PP-OCRv6 medium on Rashi script).
+- **Source of truth:** enlarged horizontal strips `REPO\data\work\pilot\crops\pNNN_*.png` (and later `data/work/<batch>/crops/`). Inspect every strip with `read_file`. The image always decides.
+- **Line 1 (`@ <label>`):** Write `@ 1b` for `p007`, `@ 2a` for `p008`, `@ 2b` for `p009`, `@ 3a` for `p010`, `@ 3b` for `p011`, etc. (folio + `a`/`b` up to where the print switches to page numbers).
+- **Drop non-body elements:**
+  - Running heads (`ציצת נובל צבי`, `קצור ציצת נובל צבי`, leaf letters `ב`, `ג`, or Arabic page numbers at the top).
+  - Bottom catchwords (e.g., `והמבצר`, `לפי`, `(זה`, `לצאת`). Verify at the foot of each page image that the catchword is dropped and not repeated at the top of the next page.
+  - Handwritten library shelfmarks (`Heb...`) and library ownership stamps (`HARVARD UNIVERSITY LIBRARY ...`). If a stamp covers printed text (as on `p007` lines 28–29), read whatever letters remain visible around the stamp, reconstruct any hidden characters only if certain from context/Scripture, and mark the place with `⚠n` in the English + a factual note in `part-NN.notes.json`.
+- **Paragraphs & Headings:**
+  - Keep one file line per printed line. Do not join lines.
+  - Insert a blank line wherever a new paragraph starts (marked by bold square opening words, indentation, or a centered short ending line before it).
+  - Put a blank line at the top of `pNNN.txt` (right after `@ <label>`) ONLY if the page begins a new paragraph; otherwise no blank line after `@ <label>`.
+  - Centered headings or section titles (e.g., `אלה דברי יעב"ץ`, `נאום המלבה"ד`, letter headers): prefix with `# ` (and `# ` + `#+ ` if a heading spans two printed lines), with a blank line before and after.
+  - Decorative printer rules (`---` or ornament dividers between Emden's introduction and the Odessa publisher's note on `p007`) are omitted; use a blank line and `# ` heading instead.
+- **Typography & spelling:**
+  - Preserve printed spelling, Hebrew abbreviations (`זצ"ל`, `עכ"ל`, `י"ל`, `לפ"ק`, `ע"כ`, `ג"כ`, `שר"י`, `ל"ה`), punctuation (`:` and `.` as printed), and parentheses `( ... )` as printed.
+  - Common Rashi-script OCR errors to watch for: `ת`/`ח`, `ב`/`כ`, `ד`/`ר`, `ס`/`ם`, `צ`/`ל`, `ו`/`ז`/`ן`, `ע`/`צ`, `ש`/`מ`, ligature `אל` read as `ל` or `מ`.
+  - Keep edition misprints as printed in `data/he/`; note them in `part-NN.notes.json` and translate the intended sense (or mark with `⚠`).
+
+---
+
+## 2. Translate into English (`data/en/part-NN.en.txt` and `data/en/part-NN.notes.json`)
+
+- **Alignment:** One English paragraph block (separated by blank lines) per Hebrew unit (`# ` heading or paragraph) that **begins** in that part's page specs (`p011-1` = lines before the 1st blank line on `p011`). Count Hebrew units and English blocks so they match 1:1.
+- **Style:** Plain, accurate, readable modern English close to the Hebrew—preserve first-person voice (Emden, Meldola, Sasportas, the Odessa publisher), no silent omissions, no padding or modern editorializing inside prose.
+- **Medieval/early-modern peoples, lands, and eras (`AGENTS.md`):**
+  - `ישמעאלים` → "Muslims" (religion/rule) or "Arabs" (people/language).
+  - `תוגר` / `המלך התוגר` → "the Ottoman Sultan" / "the Turks" (keep concise and accurate to 1665–66 context; can gloss `[lit. Togarmah]` once if helpful).
+  - `אדום` → "Christians" / "Christian lands" (unless biblical Edom).
+  - `לשון הקודש` → "Hebrew" (not "the holy tongue").
+  - `כותבי הדורות` / `סופרי הדורות` → "the chronographers".
+- **Jewish dates (`AGENTS.md`):**
+  - Every date or year in a Jewish era gets its common-era equivalent in `[square brackets]`, including chronograms and abbreviated years:
+    - Creation era (`AM`): `CE = AM - 3761 / - 3760` (`5426 [1665/6]`, `5497 [1736/7]`, `5627 [1866/7]`).
+    - Specific Hebrew month + day + year: compute exact CE date (`22 Kislev 5426` = `[30 November 1665]`; verify exact calendar conversion in Python!).
+- **Quotations (`עכ"ל`, `ע"כ`, `עד כאן`):**
+  - If the quotation is inside quotation marks, omit `"thus far his words"`. Use `"thus far his words"` (or `"thus far [his words]"`) only when there are no quotation marks.
+- **Citations & references:**
+  - Verify all explicit and implicit biblical, Talmudic, Midrashic, and Zoharic quotes against `corpora\sefaria\` using `corpus_find.py` and `oskit.verses`.
+  - Add verified biblical/rabbinic references in `[gray brackets]` using Sefaria English names (e.g., `[Eccl 2:13]`, `[Isa 62:1]`, `[Zohar I, 184b]`, `[Sanhedrin 97a]`). Note: `oskit.cite` automatically turns standard references in text into Sefaria links.
+- **Book titles & names:**
+  - Italicize book titles with `*...*` (e.g., `*Tzitzat Novel Tzvi*`, `*Torat ha-Kena'ot*`, `*Zohar*`). Do not italicize biblical books or Talmud tractate names.
+  - Consistent English names: Jacob Sasportas (`יעקב ששפורטש`), Abraham Sasportas (`אברהם ששפורטש`), Jacob Emden / Ya'avetz (`יעב"ץ`), David Meldola (`דוד ... מילדולה`), Raphael Meldola (`רפאל מילדולה`), Shabbetai Tzvi (`שבתי צבי`), Nathan of Gaza (`נתן העזתי`), Raphael Joseph [Chelebi] (`רפאל יוסף`), Meir Grünspan (`מאיר גרינשפאן`), Abraham Joshua Heschel Barsky (`אברהם יהושע העשיל בארסקי`), Menaḥem Naḥum (`מנחם נחום`).
+- **Uncertain readings & notes (`⚠n`):**
+  - Number `⚠1`, `⚠2`, ... **fresh from 1 inside each part** (wait—check `build_site.py`: `id="n{k}"`, `id="r{k}"` are per-HTML-page! Yes, number `⚠1`, `⚠2`, ... uniquely **per part** across the whole `part-NN.en.txt`, starting at `⚠1`, matching keys `"1"`, `"2"`, ... in `data/en/part-NN.notes.json`, each `{"he": "...", "note": "..."}`).
+  - Also create an empty `data/en/part-NN.fn.en.txt` if there are no printed footnotes on the page.
+- **Never use copyrighted Tishby (1954) or Dweck (2019) text or notes.**
+
+---
+
+## 3. Planned reader feature: Chronological Letters & Correspondents Index (`letters.html`)
+
+From `p011+1` onward, *Kitzur Tzitzat Novel Tzvi* consists primarily of dated letters, reports, and replies moving across Gaza, Smyrna, Constantinople, Alexandria, Livorno, Amsterdam, Hamburg, and London (1665–1668). When proofreading and translating Parts 3+, record structured letter metadata for each letter/document in `data/index/letters.json` (or per-part metadata to merge) with:
+- `date_he` and `date_ce` (e.g., `22 Kislev 5426`, `1665-11-30`)
+- `sender`, `recipient`, `origin`, `destination`
+- `summary` (1-sentence summary of contents)
+- `part` and `row` anchor (`part-NN.html#uM`)
+
+A build helper (`scripts/letters_index.py`, modeled on `kaftor-va-ferah/scripts/places_index.py`) will generate `docs/letters.html` linked from `index.html`.
