@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Jacob Sasportas, Kitzur Tzitzat Novel Tzvi: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation. Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked line by line against the Odessa 1867 scan."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/tzitzat-novel-tzvi/"
+repository-code: "https://github.com/openseforim/tzitzat-novel-tzvi"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
