@@ -5,7 +5,7 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/)**
 
-- **Status:** In progress · Parts 1–7 (prefaces, outbreak of 1665–66, prophet-testing treatise, and Aboab correspondence)
+- **Status:** In progress · Parts 1–12 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, and Gallipoli reports)
 - **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>.
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/tzitzat-novel-tzvi/issues) on this repository.
 <!-- end of top block -->
