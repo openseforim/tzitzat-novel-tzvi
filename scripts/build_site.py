@@ -47,7 +47,16 @@ def fmt_he(text, stem_for_calls):
 
 
 def toc_html():
-    return oslib.toc_parts(PARTS, C.REST)
+    link = ('<p class="about-link"><a href="letters.html">Letters &amp; correspondents index →</a></p>\n'
+            if (ROOT / "data" / "index" / "letters.json").exists() else "")
+    return link + oslib.toc_parts(PARTS, C.REST)
+
+
+def letters_page():
+    if not (ROOT / "data" / "index" / "letters.json").exists():
+        return
+    import letters_index as li
+    li.build(ROOT, DOCS, C)
 
 
 def index_page(counts):
@@ -220,7 +229,8 @@ def part_page(num):
 <details class="about"><summary>About this text</summary>
 <p class="meta">Leaves/pages {pages} ({C.EDITION}). One row is one printed heading or paragraph. Boxes marked "p. N"
 in the Hebrew show where a scan page begins; they link to {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows
-the page beside the text. References in <span class="ref">[gray brackets]</span> are the translator's.
+the page beside the text. Jacob Emden's 1757 marginal notes appear as numbered notes below the text. References in
+<span class="ref">[gray brackets]</span> are the translator's.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering or reading. The Hebrew (printed in Rashi script) was
 checked against the scan line by line; spelling and abbreviations are as printed.</p>
 </details>
@@ -246,6 +256,7 @@ def main():
     counts = {k: part_page(k) for k in sorted(PARTS)}
     index_page(counts)
     background_page()
+    letters_page()
     work_json()
 
 

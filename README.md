@@ -5,7 +5,7 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/)**
 
-- **Status:** In progress · Parts 1–2 (Emden's introduction, Meldola's preface, and the 1665–1666 opening summary)
+- **Status:** In progress · Parts 1–7 (prefaces, outbreak of 1665–66, prophet-testing treatise, and Aboab correspondence)
 - **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>.
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/tzitzat-novel-tzvi/issues) on this repository.
 <!-- end of top block -->
@@ -14,10 +14,17 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 
 | Part | Section | Pages (Odessa 1867) | Status |
 |---|---|---|---|
-| 1 | Jacob Emden's introduction and the 1867 publisher's note | `p007` (leaf 1b) | Published (pilot, 16-Dec-2026): 3 units, 6 `⚠` notes, 56 verified citations |
-| 2 | David Meldola's preface and the outbreak of 1665–1666 | `p008`–`p011-1` (leaves 2a–3b) | Published (pilot, 16-Dec-2026): 14 units, 6 `⚠` notes, 50 verified citations |
+| 1 | Jacob Emden's introduction and the 1867 publisher's note | `p007` (leaf 1b) | Published (16-Dec-2026): 3 units, 21 sentence pairs, 1,244 En words, 6 `⚠` notes |
+| 2 | David Meldola's preface and the outbreak of 1665–1666 | `p008`–`p011-1` (leaves 2a–3b) | Published (16-Dec-2026): 14 units, 59 sentence pairs, 3,561 En words, 6 `⚠` notes |
+| 3 | First dispatches, Nathan of Gaza, and the Hamburg controversy | `p011+1`–`p015-4` (leaves 3b–5b) | Published (16-Dec-2026): 15 units, 112 sentence pairs, 5,859 En words, 8 `⚠` notes |
+| 4 | Letters from the Land of Israel and Sasportas's treatise to Joseph Halevi (part 1) | `p015+4`–`p021-2` (leaves 5b–8b) | Published (16-Dec-2026): 25 units, 124 sentence pairs, 7,099 En words, 2 Emden notes, 15 `⚠` notes |
+| 5 | Sasportas's treatise to Joseph Halevi (part 2) | `p021+2`–`p025-1` (leaves 8b–10b) | Published (16-Dec-2026): 3 units, 75 sentence pairs, 4,712 En words, 10 `⚠` notes |
+| 6 | Letter to Rabbi Samuel Aboab in Venice | `p025+1`–`p028-1` (leaves 10b–12a) | Published (16-Dec-2026): 5 units, 64 sentence pairs, 4,177 En words, 7 `⚠` notes |
+| 7 | Rabbi Samuel Aboab's reply and Rabbi Joshua Nantua's letter from Alexandria | `p028+1`–`p030-3` (leaves 12a–13a) | Published (16-Dec-2026): 8 units, 59 sentence pairs, 3,392 En words, 11 `⚠` notes |
 
-Not translated yet: `p011+1`–`p107` (leaves 3b–p. 104: the letters, reports, and replies of 1665–1668, plus Jacob Emden's closing appendices).
+Total published: 7 parts (`p007`–`p030-3`, leaves 1b–13a), 73 units, 514 sentence pairs, 30,044 English words, 2 Jacob Emden notes, 63 `⚠` notes, and 17 documents in [the Letters & Correspondents index](https://openseforim.org/tzitzat-novel-tzvi/letters.html).
+
+Not translated yet: `p030+3`–`p107` (leaves 13a–p. 104: the *Vision of Abraham*, further letters and replies of 1666–1668, and Jacob Emden's closing excerpts).
 
 ## Sources
 
@@ -30,7 +37,7 @@ Not translated yet: `p011+1`–`p107` (leaves 3b–p. 104: the letters, reports,
 - **OCR:** Kraken with the PP-OCRv6 medium model (Kaggle batch 3): 102 page files (`data/he_raw/p006.txt`–`p107.txt`).
 - **Checking:** Proofread line by line against enlarged strips of the Odessa 1867 scan (`data/he/pNNN.txt`); spelling, abbreviations, and punctuation are preserved as printed; running heads and catchwords are omitted.
 - **English:** Paragraph-aligned (`data/en/part-NN.en.txt`), close to the Hebrew. Biblical, Talmudic, Midrashic, and Zoharic references are verified against Sefaria texts on disk; uncertain readings and print defects carry `⚠` notes (`data/en/part-NN.notes.json`).
-- **Planned features:** A chronological **Letters & Correspondents Index** (`letters.html`) indexing every dated letter/document (`date`, `sender`, `recipient`, `origin → destination`, `summary`, row link) as Parts 3+ are translated (see `BRIEF.md`).
+- **Features:** Sentences view (`data/seg/part-NN.seg.json`) pairing sentences across long paragraphs, Jacob Emden's 1757 two-column marginal notes extracted as numbered footnotes below each part, and a chronological **Letters & Correspondents Index** (`docs/letters.html`, `data/index/letters.json`, `scripts/letters_index.py`).
 
 ## Licence
 

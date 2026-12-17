@@ -62,7 +62,29 @@ Use `py -3.13 -I` for Python (never `python`). Do **not** run `git` or `scripts/
 
 ---
 
-## 3. Planned reader feature: Chronological Letters & Correspondents Index (`letters.html`)
+## 3. Two-column Emden marginal notes, recurring terms, and Wave 1 folios
+
+- **Two-column Emden marginal notes (`p018`, `p019`, and later flagged pages in `data/work/layout_scan.txt`):**
+  Jacob Emden's 1757 marginal notes (`הערות יעב"ץ`) are set in a narrow left column alongside Sasportas's main text (right column). Proofread using the dedicated column crops (`p018_main.png` / `p018_emden.png`, `p019_main.png` / `p019_emden.png`):
+  1. Read Sasportas's main-column lines in order (above, beside, and below the 2-column zone) — never merge Emden's narrow column into Sasportas's lines.
+  2. Place `1)` right after the Hebrew word/sentence in Sasportas's text that Emden's note glosses (or at the best anchor if no marker is printed).
+  3. At the bottom of `data/he/pNNN.txt`, add a line `---`, then `1) <Emden's note lines>` (one line per printed line).
+  4. In `data/en/part-NN.en.txt`, place `{1}` at the matching English anchor; in `data/en/part-NN.fn.en.txt`, translate the note beginning `1) ...` (consecutive numbering per page in Hebrew; `build_site.py` numbers notes sequentially across the part).
+- **Recurring Rashi-script terms & abbreviations:**
+  - `שר"י` → "may his name rot" (or "the wicked one"; keep concise)
+  - `לפ"ק` → "of the minor era" (omit redundant phrase if bracketed CE year already clarifies `[1665/6]`, or translate cleanly)
+  - `מלבה"ד` → "the publisher" (*ha-mevi le-veit ha-defus*)
+  - `ס"ט` → Sephardi signature formula (*sofo tov* / *Sephardi tahor* — omit or gloss once; e.g., keep as "S.T." or omit after name with note if helpful)
+  - `כ"ת` / `מעכ"ת` → "Your Honor" / "Your Excellency"
+  - `תוגר` / `המלך התוגר` → "the Turks" / "the Ottoman Sultan"
+  - `כנאפי"גי` → *kapıcı* (Ottoman gatekeeper/guard)
+  - Watch out for `איזמיר` (Smyrna/Izmir; OCR often reads `אחמיר`/`איחמיר`), `חברון` (Hebron; check `אברון` on scan), `קושטאנטינא` (Constantinople), `ליוורנו` (Livorno).
+- **Folio labels (`@ <label>`) for Wave 1 (`p012`–`p030`):**
+  `p012`=`4a`, `p013`=`4b`, `p014`=`5a`, `p015`=`5b`, `p016`=`6a`, `p017`=`6b`, `p018`=`7a`, `p019`=`7b`, `p020`=`8a`, `p021`=`8b`, `p022`=`9a`, `p023`=`9b`, `p024`=`10a`, `p025`=`10b`, `p026`=`11a`, `p027`=`11b`, `p028`=`12a`, `p029`=`12b`, `p030`=`13a` (verify every recto folio letter on the scan!).
+
+---
+
+## 4. Planned reader feature: Chronological Letters & Correspondents Index (`letters.html`)
 
 From `p011+1` onward, *Kitzur Tzitzat Novel Tzvi* consists primarily of dated letters, reports, and replies moving across Gaza, Smyrna, Constantinople, Alexandria, Livorno, Amsterdam, Hamburg, and London (1665–1668). When proofreading and translating Parts 3+, record structured letter metadata for each letter/document in `data/index/letters.json` (or per-part metadata to merge) with:
 - `date_he` and `date_ce` (e.g., `22 Kislev 5426`, `1665-11-30`)

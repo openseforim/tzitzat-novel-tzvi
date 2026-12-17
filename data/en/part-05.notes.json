@@ -1,0 +1,42 @@
+{
+  "1": {
+    "he": "כתתנבא הרעה",
+    "note": "On p. 9a, line 2, printed כתתנבא, apparently a misprint for כשתתנבא (\"when [the evil] prophesies/threatens\") or כשתבא (\"when it comes\"); translated according to the intended sense."
+  },
+  "2": {
+    "he": "כי זה כמה ..",
+    "note": "On p. 9a, line 13, two dots (..) are printed after כמה, marking an ellipsis or omitted duration/word."
+  },
+  "3": {
+    "he": "בוחזק כאליהו",
+    "note": "On p. 9b, line 2, printed בוחזק, a misprint for הוחזק or שהוחזק (\"that he was established\"); translated according to the intended sense."
+  },
+  "4": {
+    "he": "כלכל לא אוכל לסבול",
+    "note": "On p. 9b, line 22, printed כלכל without a word space, a misprint for כל כך (\"so much / altogether\")."
+  },
+  "5": {
+    "he": "ג\"כ דקו כחדא",
+    "note": "On p. 9b, lines 31–32, printed דקו כחדא (\"held the same precise view\"), possibly a misprint for דמו כחדא (\"were alike / agreed as one\")."
+  },
+  "6": {
+    "he": "ועל פי התנהגו",
+    "note": "On p. 9b, line 38, printed ועל פי without a suffix or following noun (for ועל פיי, \"according to my word,\" or ועל פי [דברי], \"according to [my words]\")."
+  },
+  "7": {
+    "he": "וללא אגדיל המדורה",
+    "note": "On p. 10a, line 3, printed וללא (\"and without\" / \"lest\"), apparently a misprint for ולולא or ושלא (\"and lest I enlarge\")."
+  },
+  "8": {
+    "he": "שבת\"י לב\"י ... לבי",
+    "note": "On p. 10a (p024), lines 30, 31, 34, and 35 print שבת\"י לב\"י / שבת\"י לבי / במלת לב\"י / לבי (with ל for צ), typesetting errors for צב\"י / צבי (Shabbetai Tzvi); line 32 prints ר\"ת צבי."
+  },
+  "9": {
+    "he": "במלוי של ע\"ב לבד שהוא כמנין בן כוזיבא",
+    "note": "The filling letters of the 72-letter expansion of the Tetragrammaton (יוד הי ויו הי) sum to 46 (וד י יו י = 10 + 10 + 16 + 10), which is the gematria of כוזיבא (20 + 6 + 7 + 10 + 2 + 1 = 46), whereas בן כוזיבא sums to 98."
+  },
+  "10": {
+    "he": "א' שנה",
+    "note": "On p. 10b, line 3, printed א' שנה (\"one year\"), possibly a misprint for מ' שנה (\"forty years\") in the pseudo-apocalyptic source."
+  }
+}

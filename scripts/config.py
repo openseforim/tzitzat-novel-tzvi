@@ -6,8 +6,8 @@ TITLE_HTML = "Jacob Sasportas, <i>Kitzur Tzitzat Novel Tzvi</i>"
 SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters and reports against Shabbetai Tzvi, with an English translation"
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
-NOTES_HEAD = "Footnotes"
-REST = "Leaves 3b–104 (letters, reports, and replies of 1665–1668, plus Jacob Emden's closing excerpts)"
+NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
+REST = "Leaves 13a–p. 104 (the Vision of Abraham, further letters and replies of 1666–1668, and Jacob Emden's closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -28,6 +28,21 @@ PARTS = {
     2: ("David Meldola's preface and the outbreak of 1665–1666",
         "How Meldola abridged Sasportas's manuscript in 1737, the first reports from Gaza and Smyrna in Kislev 5426 [1665], and Sasportas's early warnings (leaves 2a–3b)",
         ["p008", "p009", "p010", "p011-1"]),
+    3: ("First dispatches, Nathan of Gaza, and the Hamburg controversy",
+        "Nathan's letters from Gaza, miracle reports, Sasportas's warnings to Amsterdam and Jerusalem, Isaac Nahar's letter, and the royal blessing instituted in Hamburg (leaves 3b–5b)",
+        ["p011+1", "p012", "p013", "p014", "p015-4"]),
+    4: ("Letters from the Land of Israel and Sasportas's treatise to Joseph Halevi (part 1)",
+        "Reports from Shalom ben Joseph and Meir Rofe, Nathan of Gaza's letter to Amsterdam, and Sasportas's halakhic critique of unverified prophecy (leaves 5b–8b)",
+        ["p015+4", "p016", "p017", "p018", "p019", "p020", "p021-2"]),
+    5: ("Sasportas's treatise to Joseph Halevi (part 2)",
+        "Spontaneous prophecy among women and children, the abolition of fasts, North African news, and refuting Nathan of Gaza's gematriot and Joshua Nantua (leaves 8b–10b)",
+        ["p021+2", "p022", "p023", "p024", "p025-1"]),
+    6: ("Letter to Rabbi Samuel Aboab in Venice",
+        "Sasportas's epistle of 3 Adar II 5426 [10 March 1666] to Samuel Aboab analyzing the Sabbatean claims and rabbinic rules of prophecy (leaves 10b–12a)",
+        ["p025+1", "p026", "p027", "p028-1"]),
+    7: ("Rabbi Samuel Aboab's reply and Rabbi Joshua Nantua's letter from Alexandria",
+        "Aboab's response from Devar Shmuel urging quiet caution, followed by Joshua Nantua's letter from Alexandria to Livorno defending Shabbetai Tzvi (leaves 12a–13a)",
+        ["p028+1", "p029", "p030-3"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -78,7 +93,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Parts 1–2 (Emden's introduction, Meldola's preface, and the 1665–1666 opening summary)",
+    "status_label": "In progress · Parts 1–7 (prefaces, outbreak of 1665–66, prophet-testing treatise, and Aboab correspondence)",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",
