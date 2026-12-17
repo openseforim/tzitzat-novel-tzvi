@@ -1,0 +1,38 @@
+{
+  "1": {
+    "he": "הגאליבי של המשנה",
+    "note": "On p. 20b (p045), line 27, printed הגאליבי, apparently representing the Ottoman title çelebi (gentleman/steward) or kâhya (deputy/intendant) of the Grand Vizier's deputy."
+  },
+  "2": {
+    "he": "כ\"ב לתמוז ביום ב'",
+    "note": "On p. 21a (p046), line 14, printed כ\"ב לתמוז ביום ב' (\"22 Tammuz, on Monday\"); by the Jewish calendar 22 Tammuz 5426 fell on Sunday, 25 July 1666, whereas Monday was 23 Tammuz (26 July 1666)."
+  },
+  "3": {
+    "he": "יום ו' ליום תחיית רוחי ואורי הוא כ\"ב לתמוז",
+    "note": "On p. 21a (p046), line 37, Shabbetai Tzvi dates his letter יום ו' ליום תחיית רוחי ואורי הוא כ\"ב לתמוז (lit. \"Day 6 of the day of the revival of my spirit and my light, which is 22 Tammuz\"). While יום ו' ordinarily denotes Friday, 22 Tammuz 5426 fell on Sunday, 25 July 1666; here it counts the sixth day inclusively from 17 Tammuz (20 July 1666), which Shabbetai Tzvi turned into a festival."
+  },
+  "4": {
+    "he": "ושנ\"ת גאו\"לי בא\"ה (בגימטריא שבתא\"י צב\"י)",
+    "note": "On p. 21a (p046), lines 40–41, שנת גאולי באה sums to 808, and together with the prefixed conjunctive vav (ושנת גאולי באה) sums to 814, matching the gematria of שבתי צבי (814; or שבתאי צבי = 815)."
+  },
+  "5": {
+    "he": "כדמות נחש עקלתון כזה ?",
+    "note": "On p. 21b (p047), line 2, printed with a coiled, S-shaped printer's glyph resembling a question mark without a dot (represented here as ?), illustrating Shabbetai Tzvi's serpent-shaped signature flourish."
+  },
+  "6": {
+    "he": "ודברו אתו עמו",
+    "note": "On p. 21b (p047), lines 7–8, printed with a dittography: אתו at the end of line 7 followed by עמו at the start of line 8 (\"spoke with him with him\")."
+  },
+  "7": {
+    "he": "שנת ה כה בשפטיך ליצירה",
+    "note": "On p. 21b (p047), line 14, printed with bolded ה כה (with a letter-width gap after ה) before בשפטיך, apparently corrupting תזכה בשפטך (Ps 51:6, \"that You may be blameless when You judge\"), where תזכה sums to 432 (5432 [1671/2] AM, with ה printed for ת and ז dropped) or possibly תכ\"ז (5427 [1666/7] AM), since Sunday of Parashat Noaḥ following Tammuz 5426 was 25 Tishrei 5427 (24 October 1666)."
+  },
+  "8": {
+    "he": "דחית לן חד טב מכולהו",
+    "note": "On p. 21b (p047), line 30, printed דחית לן, a misprint for דאית לן (\"for we have one better than all of them\"), quoting Esther Rabbah 1:2 on Ps 105:7."
+  },
+  "9": {
+    "he": "והתיחדו עם גרושתו הראשונה",
+    "note": "On p. 21b (p047), line 32, printed והתיחדו (lit. \"and they secluded themselves\"), apparently a misprint or contracted form for והתייחדותו or וייחודו (\"and his secluding himself\")."
+  }
+}

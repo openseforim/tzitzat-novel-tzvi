@@ -5,7 +5,7 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/)**
 
-- **Status:** In progress · Parts 1–7 (prefaces, outbreak of 1665–66, prophet-testing treatise, and Aboab correspondence)
+- **Status:** In progress · Parts 1–12 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, and Gallipoli reports)
 - **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>.
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/tzitzat-novel-tzvi/issues) on this repository.
 <!-- end of top block -->
@@ -21,10 +21,15 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 | 5 | Sasportas's treatise to Joseph Halevi (part 2) | `p021+2`–`p025-1` (leaves 8b–10b) | Published (16-Dec-2026): 3 units, 75 sentence pairs, 4,712 En words, 10 `⚠` notes |
 | 6 | Letter to Rabbi Samuel Aboab in Venice | `p025+1`–`p028-1` (leaves 10b–12a) | Published (16-Dec-2026): 5 units, 64 sentence pairs, 4,177 En words, 7 `⚠` notes |
 | 7 | Rabbi Samuel Aboab's reply and Rabbi Joshua Nantua's letter from Alexandria | `p028+1`–`p030-3` (leaves 12a–13a) | Published (16-Dec-2026): 8 units, 59 sentence pairs, 3,392 En words, 11 `⚠` notes |
+| 8 | The Vision of Abraham and the Venice–Constantinople correspondence | `p030+3`–`p032-4` (leaves 13a–14a) | Published (17-Dec-2026): 9 units, 46 sentence pairs, 2,756 En words, 10 `⚠` notes |
+| 9 | Letters to Venice and Prague, Rabbi Simeon's reply, and Solomon Ḥai Saraval's report | `p032+4`–`p036-1` (leaves 14a–16a) | Published (17-Dec-2026): 11 units, 66 sentence pairs, 4,385 En words, 12 `⚠` notes |
+| 10 | Epistle to the rabbis of Smyrna (Aaron Lapapa and Solomon Algazi) | `p036+1`–`p041-1` (leaves 16a–18b) | Published (17-Dec-2026): 10 units, 111 sentence pairs, 7,402 En words, 14 `⚠` notes |
+| 11 | Correspondence with Rabbi Raphael Supino of Livorno | `p041+1`–`p045-1` (leaves 18b–20b) | Published (17-Dec-2026): 5 units, 84 sentence pairs, 4,958 En words, 18 `⚠` notes |
+| 12 | Imprisonment at Gallipoli, the Polish scholars' visit, and Sasportas's dream | `p045+1`–`p047-3` (leaves 20b–21b) | Published (17-Dec-2026): 8 units, 59 sentence pairs, 3,419 En words, 1 Emden note, 9 `⚠` notes |
 
-Total published: 7 parts (`p007`–`p030-3`, leaves 1b–13a), 73 units, 514 sentence pairs, 30,044 English words, 2 Jacob Emden notes, 63 `⚠` notes, and 17 documents in [the Letters & Correspondents index](https://openseforim.org/tzitzat-novel-tzvi/letters.html).
+Total published: 12 parts (`p007`–`p047-3`, leaves 1b–21b), 116 units, 880 sentence pairs, 52,964 English words, 3 Jacob Emden notes, 126 `⚠` notes, and 30 documents in [the Letters & Correspondents index](https://openseforim.org/tzitzat-novel-tzvi/letters.html).
 
-Not translated yet: `p030+3`–`p107` (leaves 13a–p. 104: the *Vision of Abraham*, further letters and replies of 1666–1668, and Jacob Emden's closing excerpts).
+Not translated yet: `p047+3`–`p107` (leaves 21b–p. 104: Sasportas's extended reply to Raphael Supino, further letters and replies of 1666–1668, and Jacob Emden's closing excerpts).
 
 ## Sources
 

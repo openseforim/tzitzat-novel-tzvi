@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "Leaves 13a–p. 104 (the Vision of Abraham, further letters and replies of 1666–1668, and Jacob Emden's closing excerpts)"
+REST = "Leaves 21b–p. 104 (Sasportas's extended reply to Raphael Supino, further letters and reports of 1666–1668, and Jacob Emden's closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -43,6 +43,21 @@ PARTS = {
     7: ("Rabbi Samuel Aboab's reply and Rabbi Joshua Nantua's letter from Alexandria",
         "Aboab's response from Devar Shmuel urging quiet caution, followed by Joshua Nantua's letter from Alexandria to Livorno defending Shabbetai Tzvi (leaves 12a–13a)",
         ["p028+1", "p029", "p030-3"]),
+    8: ("The Vision of Abraham and the Venice–Constantinople correspondence",
+        "The pseudepigraphic Vision of Abraham attributed to Abraham Yakhini, Venice's inquiry to Constantinople, and the coded mercantile reply of six Constantinople rabbis (leaves 13a–14a)",
+        ["p030+3", "p031", "p032-4"]),
+    9: ("Letters to Venice and Prague, Rabbi Simeon's reply, and Solomon Ḥai Saraval's report",
+        "Sasportas's epistle to Venice questioning the Constantinople letter, his warnings to Vienna and Prague, Rabbi Simeon of Prague's reply, and Solomon Ḥai Saraval's Venice dispatch (leaves 14a–16a)",
+        ["p032+4", "p033", "p034", "p035", "p036-1"]),
+    10: ("Epistle to the rabbis of Smyrna (Aaron Lapapa and Solomon Algazi)",
+        "Sasportas's two-edition epistle to Smyrna refuting unfulfilled messianic signs, the Constantinople riddle letter, the abolition of Tisha B'Av, Nantua's claims, and the Vision of Abraham (leaves 16a–18b)",
+        ["p036+1", "p037", "p038", "p039", "p040", "p041-1"]),
+    11: ("Correspondence with Rabbi Raphael Supino of Livorno",
+        "Sasportas's ironic probing letter to Raphael Supino (3 Adar II 5426) and Supino's Sabbatean reply from Livorno reporting prophesies and urging delay until 5430 (leaves 18b–20b)",
+        ["p041+1", "p042", "p043", "p044", "p045-1"]),
+    12: ("Imprisonment at Gallipoli, the Polish scholars' visit, and Sasportas's dream",
+        "Shabbetai Tzvi's arrest in Constantinople, transfer to Gallipoli, the visit of the Taz's son and R. Leib, his letter to the Taz with a serpent flourish, and Sasportas's dream-question (leaves 20b–21b)",
+        ["p045+1", "p046", "p047-3"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -93,7 +108,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Parts 1–7 (prefaces, outbreak of 1665–66, prophet-testing treatise, and Aboab correspondence)",
+    "status_label": "In progress · Parts 1–12 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, and Gallipoli reports)",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",

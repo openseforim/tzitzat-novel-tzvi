@@ -81,6 +81,11 @@ Use `py -3.13 -I` for Python (never `python`). Do **not** run `git` or `scripts/
   - Watch out for `איזמיר` (Smyrna/Izmir; OCR often reads `אחמיר`/`איחמיר`), `חברון` (Hebron; check `אברון` on scan), `קושטאנטינא` (Constantinople), `ליוורנו` (Livorno).
 - **Folio labels (`@ <label>`) for Wave 1 (`p012`–`p030`):**
   `p012`=`4a`, `p013`=`4b`, `p014`=`5a`, `p015`=`5b`, `p016`=`6a`, `p017`=`6b`, `p018`=`7a`, `p019`=`7b`, `p020`=`8a`, `p021`=`8b`, `p022`=`9a`, `p023`=`9b`, `p024`=`10a`, `p025`=`10b`, `p026`=`11a`, `p027`=`11b`, `p028`=`12a`, `p029`=`12b`, `p030`=`13a` (verify every recto folio letter on the scan!).
+- **Folio labels (`@ <label>`) for Wave 2 (`p031`–`p047`):**
+  Odessa 1867 prints Hebrew folio letters on rectos (even `pNNN`) and Arabic page numbers (`2 × leaf`) on versos (odd `pNNN`). Wave 2 folios: `p031`=`13b` (prints `62` misprint for `26`), `p032`=`14a` (`יד`), `p033`=`14b`, `p034`=`15a` (`טו`), `p035`=`15b`, `p036`=`16a` (`טז`), `p037`=`16b`, `p038`=`17a` (`יז`), `p039`=`17b`, `p040`=`18a` (`יח`), `p041`=`18b` (`36`), `p042`=`19a` (`יט`), `p043`=`19b` (`38`), `p044`=`20a` (`כ`), `p045`=`20b`, `p046`=`21a` (`כא`), `p047`=`21b` (`42`).
+- **Wave 2 two-column note (`p047`):**
+  On `p047` lines 26–30 (verso outer margin = **LEFT** column, `p047_emden.png`; Sasportas's main text = **RIGHT** column, `p047_main.png`), Jacob Emden adds a 5-line gloss (`שקל המחבר קלות כחמורות... מן הקל מביא אל החמור :`). Anchor `1)` in Sasportas's sentence, place `---` + `1) <Emden note lines>` at the bottom of `data/he/p047.txt`, `{1}` in `part-12.en.txt`, and `1) ...` in `part-12.fn.en.txt`.
+- **Citation brackets:** Never combine a Tanakh ref and a Talmud/Mishnah ref (or multiple Talmud refs) inside a single `[...; ...]` bracket; keep separate brackets (e.g., `[Mal 2:16] [Gittin 90b]`) so `oskit.cite.link_outside_osv` links every citation.
 
 ---
 
