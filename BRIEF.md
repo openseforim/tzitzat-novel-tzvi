@@ -85,6 +85,13 @@ Use `py -3.13 -I` for Python (never `python`). Do **not** run `git` or `scripts/
   Odessa 1867 prints Hebrew folio letters on rectos (even `pNNN`) and Arabic page numbers (`2 × leaf`) on versos (odd `pNNN`). Wave 2 folios: `p031`=`13b` (prints `62` misprint for `26`), `p032`=`14a` (`יד`), `p033`=`14b`, `p034`=`15a` (`טו`), `p035`=`15b`, `p036`=`16a` (`טז`), `p037`=`16b`, `p038`=`17a` (`יז`), `p039`=`17b`, `p040`=`18a` (`יח`), `p041`=`18b` (`36`), `p042`=`19a` (`יט`), `p043`=`19b` (`38`), `p044`=`20a` (`כ`), `p045`=`20b`, `p046`=`21a` (`כא`), `p047`=`21b` (`42`).
 - **Wave 2 two-column note (`p047`):**
   On `p047` lines 26–30 (verso outer margin = **LEFT** column, `p047_emden.png`; Sasportas's main text = **RIGHT** column, `p047_main.png`), Jacob Emden adds a 5-line gloss (`שקל המחבר קלות כחמורות... מן הקל מביא אל החמור :`). Anchor `1)` in Sasportas's sentence, place `---` + `1) <Emden note lines>` at the bottom of `data/he/p047.txt`, `{1}` in `part-12.en.txt`, and `1) ...` in `part-12.fn.en.txt`.
+- **Folio labels (`@ <label>`) for Wave 3 (`p048`–`p066`):**
+  `p048`=`22a`, `p049`=`22b`, `p050`=`23a`, `p051`=`23b`, `p052`=`24a`, `p053`=`24b`, `p054`=`25a`, `p055`=`25b`, `p056`=`26a`, `p057`=`26b`, `p058`=`27a`, `p059`=`27b`, `p060`=`28a`, `p061`=`28b`, `p062`=`29a`, `p063`=`29b`, `p064`=`30a`, `p065`=`30b`, `p066`=`31a`.
+- **Wave 3 two-column Emden notes (ALL on the LEFT column; Sasportas on RIGHT):**
+  - `p049`–`p050` (cross-page, Part 13): place `1)` anchor on `p049` L35, `---` + `1) <p049 Emden lines>` at bottom of `p049.txt`, and `---` + `<p050 Emden lines>` (**no** `1)` prefix!) at bottom of `p050.txt` so `build_site.py` joins them as `{1}`.
+  - `p055` (Part 14): 21-line Emden note on L14–33 (`---` + `1) <lines>`).
+  - `p057` (Part 15): 7-line Emden note on L1–7 (`---` + `1) <lines>`).
+  - `p062` (Part 17, file owned by Part 16): 7-line Emden note on L34–40 beside Shabbetai Tzvi's letter to Sofia (`---` + `1) <lines>`).
 - **Citation brackets:** Never combine a Tanakh ref and a Talmud/Mishnah ref (or multiple Talmud refs) inside a single `[...; ...]` bracket; keep separate brackets (e.g., `[Mal 2:16] [Gittin 90b]`) so `oskit.cite.link_outside_osv` links every citation.
 
 ---
