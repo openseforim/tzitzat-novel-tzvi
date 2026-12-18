@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "Leaves 21b–p. 104 (Sasportas's extended reply to Raphael Supino, further letters and reports of 1666–1668, and Jacob Emden's closing excerpts)"
+REST = "Leaves 23a–p. 104 (remainder of Sasportas's extended reply to Raphael Supino, further letters and reports of 1666–1668, and Jacob Emden's closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -58,6 +58,9 @@ PARTS = {
     12: ("Imprisonment at Gallipoli, the Polish scholars' visit, and Sasportas's dream",
         "Shabbetai Tzvi's arrest in Constantinople, transfer to Gallipoli, the visit of the Taz's son and R. Leib, his letter to the Taz with a serpent flourish, and Sasportas's dream-question (leaves 20b–21b)",
         ["p045+1", "p046", "p047-3"]),
+    13: ("Sasportas questions Raphael Supino about the evidence",
+        "The intercepted reply, the testimony of the Egyptian sages, and Maimonides’ tests for the Messiah (leaves 21b–23a)",
+        ["p047+3", "p048", "p049", "p050-1"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -108,7 +111,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Parts 1–12 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, and Gallipoli reports)",
+    "status_label": "In progress · Parts 1–13 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, Gallipoli reports, and the opening of the reply to Supino)",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",

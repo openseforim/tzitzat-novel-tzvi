@@ -153,7 +153,7 @@ def parse_pages(stems):
                         cur = None
                         continue
                     sys.exit(f"{stem}: footnote {orig} has no call in the text")
-            elif cur and s and mode != "+":
+            elif cur and s:
                 cur[2] += " " + s
     if para:
         units.append(("p", " ".join(para)))
