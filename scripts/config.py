@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "Leaves 25b–p. 104 (remainder of Sasportas's extended reply to Raphael Supino, further letters and reports of 1666–1668, and Jacob Emden's closing excerpts)"
+REST = "Leaves 34a–p. 104 (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -64,6 +64,21 @@ PARTS = {
     14: ("Sasportas on the arrest and the signs of redemption",
         "The reply to Raphael Supino continues with the fast of Tevet, the voyage to Constantinople, public penance, prophecy and the star Saturn (leaves 23a–25b)",
         ["p050+1", "p051", "p052", "p053", "p054", "p055-2"]),
+    15: ("Sasportas concludes his reply to Supino",
+        "The lion on the arm, the women prophets, the sages of Smyrna and the danger of losing faith in redemption (leaves 25b–27b)",
+        ["p055+2", "p056", "p057", "p058", "p059-2"]),
+    16: ("An inquiry from Constantinople and a petition from Amsterdam",
+        "The rabbis ask Abraham Amigo to investigate Nathan. The Keter Torah academy asks Shabbetai Tzvi whether to set out (leaves 27b–29a)",
+        ["p059+2", "p060", "p061", "p062-3"]),
+    17: ("The Ninth of Av proclaimed a festival",
+        "The decree sent to Sofia, the quarrel over the fast and Shalom ben Joseph’s report from Jerusalem (leaves 29a–31a)",
+        ["p062+3", "p063", "p064", "p065", "p066-2"]),
+    18: ("Joseph Halevi reports the conversion of Shabbetai Tzvi",
+        "Halevi’s letter from Livorno on his sermons, the rumored ban, the Polish visitor to Gallipoli and the Sultan’s court at Adrianople (leaves 31a–32b)",
+        ["p066+2", "p067", "p068", "p069-1"]),
+    19: ("Sasportas replies to Joshua Nantua",
+        "The Polish visitor, the believers’ explanations for the conversion and a reply signed by Isaac son of Raphael Minano (leaves 32b–34a)",
+        ["p069+1", "p070", "p071", "p072-4"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -114,7 +129,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Parts 1–14 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, Gallipoli reports, and the reply to Supino)",
+    "status_label": "In progress · Parts 1–19 (through the reports of Shabbetai Tzvi’s conversion and the reply to Joshua Nantua)",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",
