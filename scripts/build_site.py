@@ -71,45 +71,23 @@ def work_json():
     oslib.work_json(DOCS, C.WORK)
 
 
-def vision_note(num, row):
-    if (num, row) not in ((8, 2), (19, 7)):
-        return ""
-    other = ('<a href="part-19.html#u7">the reply to Nantua (Part 19, §7)</a>' if num == 8
-             else '<a href="part-08.html#u2">the fuller Vision (Part 8, §§2–4)</a>')
-    return f"""<details id="vision" class="notes">
-<summary>Compare the two tellings of the Vision of Abraham</summary>
-<p>Compare {other}. The reply quotes in fragments, repeatedly marking omissions with
-<bdi lang="he">כו׳</bdi> (“etc.”). It skips the birth announcement and most of the vision of the mountain.
-Its most pointed reversals come after the quotation.</p>
-<p><b>One year or forty?</b> <a href="part-08.html#u2">Part 8, §2</a> gives Abraham forty years in seclusion
-(<bdi lang="he">מ׳ שנה</bdi>). <a href="part-19.html#u7">Part 19, §7</a> gives him one
-(<bdi lang="he">שנה א׳</bdi>). An earlier quotation already has one year
-(<a href="part-05.html#u3">Part 5, §3</a>), so the shorter period need not be a joke at Abraham’s expense.
-That quotation also gives a cubit and a half where Parts 8 and 19 give a cubit and a span.</p>
-<p><b>Power or sect?</b> In <a href="part-08.html#u3">Part 8, §3</a> the creatures “come forth”
-(<bdi lang="he">ויצאו</bdi>). The second name in Leviticus 11:30, <bdi lang="he">הכח</bdi>, can also be
-read as “the power.” The vision has just promised to show the man’s power and soon repeats
-<bdi lang="he">כח האיש הזה</bdi>. In the reply the pair “come” (<bdi lang="he">ויבאו</bdi>), and
-“the sect” may take the place of “the power.” See <a href="part-19.html#n16">Part 19, note 16</a>.
-The change from <bdi lang="he">קרנוס</bdi> to <bdi lang="he">קורנס</bdi> leaves the hammer in his hand in both tellings.</p>
-<p><b>Whose children?</b> Part 8 calls the leaders and sages “children of Lilith” (§3).
-In a separate passage about Isaac, the “children of harlotry” who join him to trip him up are
-children of <em>Naamah</em> (<a href="part-08.html#u4">§4</a>). The reply combines the two phrases,
-drops the attempt to lead him astray and makes association itself incriminating.
-“From the side of Lilith” becomes “from his own side” (<bdi lang="he">מסטרא דלילית … מסיטרא דיליה</bdi>).
-Compare the explicit reversal in <a href="part-10.html#u10">Part 10, §10</a> and the discussion of
-Lilith in <a href="part-19.html#u6">Part 19, §6</a>.</p>
-<p><b>Fulfillment by reversal.</b> The prediction that he would give himself to sanctify the Name
-becomes a charge that he gave himself to profane it. Then the writer says the prophet accidentally
-hit the truth. Throwing a stone at the idol Markulis is itself its customary worship
-(<a href="https://www.sefaria.org/Sanhedrin.64a">Sanhedrin 64a</a>).
-The verb <bdi lang="he">החטיא</bdi> (“miss”) works equally well with the stone’s target and with the truth.</p>
-<p><b>Attribution.</b> Compare <a href="part-08.html#u5">the accusation and denial in Part 8</a>
-with <a href="part-19.html#fn-1">Emden’s marginal gloss in Part 19</a>. The story that Abraham Yakhini
-erased a passage and substituted this one belongs to the gloss. For a manuscript catalogued with
-Nathan’s commentary, see <a href="https://www.nli.org.il/he/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990000597300205171&amp;scope=PNX_MANUSCRIPTS&amp;vid=MANUSCRIPTS">NYPL Ms. Heb. 185, fol. 86a onward</a>.
-Its catalogue incipit spells out “forty years.”</p>
-</details>"""
+def tn_load(num):
+    """Translator's notes of a part: data/en/part-NN.tn.json, {"a": {"row": N, "after": "words of the English", "html": "..."}}.
+    The call goes after the first place of those words in the row's English, so the aligned text does not change."""
+    path = ROOT / "data" / "en" / f"part-{num:02d}.tn.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def tn_calls(num, tn, row, en_html):
+    for k, v in tn.items():
+        if v["row"] != row:
+            continue
+        anchor = e(v["after"], quote=False)
+        if anchor not in en_html:
+            sys.exit(f"part {num}: translator's note {k}: '{v['after']}' is not in row {row}")
+        en_html = en_html.replace(anchor, anchor + f'<sup class="fn tn" id="tnref-{k}"><a href="#tn-{k}"'
+                                  f' title="translator\'s note">{k}</a></sup>', 1)
+    return en_html
 
 
 def parse_pages(stems):
@@ -223,6 +201,7 @@ def part_page(num):
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
     rows, cur = [], None
     segs = seg_rows(num)
+    tn = tn_load(num)
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -242,10 +221,9 @@ def part_page(num):
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h, None), fmt_en(x)
+        en_html = tn_calls(num, tn, i, en_html)
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
-        if note := vision_note(num, i):
-            rows.append(note)
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
         x = re.sub(r"^\d+\)\s*", "", x)
@@ -263,6 +241,7 @@ def part_page(num):
         f' — {cite.link(italics(e(v["note"], quote=False)))}</li>'
         for k, v in warn.items()
     )
+    tn_rows = "\n".join(f'<li id="tn-{k}"><a href="#tnref-{k}">{k}</a> {v["html"]}</li>' for k, v in tn.items())
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
@@ -273,7 +252,7 @@ def part_page(num):
 <p class="meta">Leaves/pages {pages} ({C.EDITION}). One row is one printed heading or paragraph. Boxes marked "p. N"
 in the Hebrew show where a scan page begins; they link to {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows
 the page beside the text. Jacob Emden's 1757 marginal notes appear as numbered notes below the text. References in
-<span class="ref">[gray brackets]</span> are the translator's.
+<span class="ref">[gray brackets]</span> are the translator's{"; small letters (a, b) call the translator's notes at the foot of the page" if tn else ""}.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering or reading. The Hebrew (printed in Rashi script) was
 checked against the scan line by line; spelling and abbreviations are as printed.</p>
 </details>
@@ -283,6 +262,7 @@ checked against the scan line by line; spelling and abbreviations are as printed
 {(chr(10) + '<h2 class="fnhead">' + C.NOTES_HEAD + '</h2>' + chr(10) + chr(10).join(fnrows)) if fnrows else ""}
 </main>
 <footer id="notes">
+{('<h2 id="tnotes">Translator’s notes</h2>' + chr(10) + '<ul class="notes tnotes">' + chr(10) + tn_rows + chr(10) + '</ul>') if tn_rows else ''}
 {('<h2>Uncertain renderings</h2>' + chr(10) + '<ul class="notes">' + chr(10) + warn_rows + chr(10) + '</ul>') if warn_rows else ''}
 <nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav>
 </footer>
