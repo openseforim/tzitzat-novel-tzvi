@@ -142,5 +142,6 @@ WORK = {
     "cite": "Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim",
     "url": "https://openseforim.org/tzitzat-novel-tzvi/",
     "repo": "https://github.com/openseforim/tzitzat-novel-tzvi",
+    "doi": "10.5281/zenodo.25419212",
     "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
 }
