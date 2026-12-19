@@ -9,10 +9,18 @@ abstract: "The letters and reports kept by Rabbi Jacob Sasportas against the Sab
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/tzitzat-novel-tzvi/"
 repository-code: "https://github.com/openseforim/tzitzat-novel-tzvi"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Sabbateanism"
+  - "Jacob Sasportas"
+  - "Shabbetai Tzvi"
+  - "messianism"
+  - "17th century"
 doi: "10.5281/zenodo.25419212"
