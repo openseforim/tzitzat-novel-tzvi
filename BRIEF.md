@@ -114,6 +114,10 @@ Review all three items below alongside the scans, including both sides of a shar
 - Compare the opening, signature, closing formula and return to narrative. Add confirmed complete paragraph ranges to `RANGES` in `scripts/editorial.py` as (first part, first row, last part, last row). Revisit documents that began in a previous installment. For an incomplete text, embedded excerpt or mid-paragraph transition, record what is known in the index without implying a false boundary.
 - Check the opening and closing labels against the Hebrew, including nested quotations. Follow links both ways between the text and `letters.html`.
 
+### Translation terminology
+
+Use *Ra‘aya Meheimna* for רעיא מהימנא. Render kabbalistic קליפה as “husk” and קליפות as “husks”.
+
 ### People and allegiances
 
 - Update `data/index/people.json` for new figures and new evidence about existing figures. Check variant names before adding an entry. Include English and Hebrew names, position, a concise evidence statement and supporting [part, row] pairs.
