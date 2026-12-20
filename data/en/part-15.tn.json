@@ -1,0 +1,12 @@
+{
+  "a": {
+    "row": 5,
+    "after": "the steppe",
+    "html": "<p>The marked words adapt Job 39:6. The wild ass’s home in the steppe becomes a description of the people whom the spirit visits.</p>"
+  },
+  "b": {
+    "row": 8,
+    "after": "the might of salvation",
+    "html": "<p>The printer marks <bdi lang=\"he\">התתן לסוס</bdi> and <bdi lang=\"he\">גבורות</bdi> on either side of the question about dreaming. Compare the singular <bdi lang=\"he\">גבורה</bdi> in Job 39:19.</p>"
+  }
+}

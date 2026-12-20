@@ -203,6 +203,9 @@ def part_page(num):
     rows, cur = [], None
     segs = seg_rows(num)
     tn = tn_load(num)
+    for letter, note in tn.items():
+        if not 1 <= note["row"] <= len(units):
+            sys.exit(f"part {num}: note {letter} has no corresponding paragraph")
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -222,7 +225,7 @@ def part_page(num):
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h, None), fmt_en(x)
-        he_html = editorial.emphasize((num, i), he_html)
+        he_html = editorial.emphasize((num, i), he_html, tn)
         en_html = tn_calls(num, tn, i, en_html)
         rows.append(editorial.boundary(num, i, True))
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
@@ -256,10 +259,10 @@ def part_page(num):
 <p class="meta">Leaves/pages {pages} ({C.EDITION}). One row is one printed heading or paragraph. Boxes marked "p. N"
 in the Hebrew show where a scan page begins; they link to {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows
 the page beside the text. Jacob Emden's 1757 marginal notes appear as numbered notes below the text. References in
-<span class="ref">[gray brackets]</span> are the translator's{"; small letters (a, b) call the translator's notes at the foot of the page" if tn else ""}.
+<span class="ref">[gray brackets]</span> are the translator's{"; lettered badges (a, b) call the translator's notes at the foot of the page" if tn else ""}.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering or reading. The Hebrew (printed in Rashi script) was
 checked against the scan line by line; spelling and abbreviations are as printed. Bold Hebrew marks selected acrostic initials, date words and passages from Job
-distinguished in the Odessa printing. Letter numbers and end labels are editorial additions for documents
+distinguished in the Odessa printing. Italic, underlined initials show how to read an acrostic. Letter numbers and end labels are editorial additions for documents
 whose limits coincide with paragraph breaks.</p>
 </details>
 {editorial.STYLE}

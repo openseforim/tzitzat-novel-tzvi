@@ -1,0 +1,12 @@
+{
+  "a": {
+    "row": 3,
+    "after": "she weeps bitterly",
+    "html": "<p>Of the two words <bdi lang=\"he\">בכה תבכה</bdi> (Lamentations 1:2), the printer marks only the second. Its letters total 427, dating the letter to 5427 (1666–67).</p>"
+  },
+  "b": {
+    "row": 3,
+    "after": "initial letters",
+    "html": "<p>The marked initials of <bdi lang=\"he\">צדיק באמונתו יחיה</bdi> spell <bdi lang=\"he\">צבי</bdi>. See the <a href=\"part-08.html#tn-c\">same reading in the Vision</a>.</p>"
+  }
+}

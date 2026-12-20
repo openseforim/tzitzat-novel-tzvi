@@ -96,12 +96,26 @@ Use `py -3.13 -I` for Python (never `python`). Do **not** run `git` or `scripts/
 
 ---
 
-## 4. Planned reader feature: Chronological Letters & Correspondents Index (`letters.html`)
+## 4. Required editorial pass for every installment
 
-From `p011+1` onward, *Kitzur Tzitzat Novel Tzvi* consists primarily of dated letters, reports, and replies moving across Gaza, Smyrna, Constantinople, Alexandria, Livorno, Amsterdam, Hamburg, and London (1665–1668). When proofreading and translating Parts 3+, record structured letter metadata for each letter/document in `data/index/letters.json` (or per-part metadata to merge) with:
-- `date_he` and `date_ce` (e.g., `22 Kislev 5426`, `1665-11-30`)
-- `sender`, `recipient`, `origin`, `destination`
-- `summary` (1-sentence summary of contents)
-- `part` and `row` anchor (`part-NN.html#uM`)
+Review all three items below alongside the scans, including both sides of a shared page. The person integrating the part checks the resulting HTML and both indexes before publication.
 
-A build helper (`scripts/letters_index.py`, modeled on `kaftor-va-ferah/scripts/places_index.py`) will generate `docs/letters.html` linked from `index.html`.
+### Typography and lettered notes
+
+- Inspect each line for switches from Rashi to square type, changes of size and dots above letters. Distinguish ordinary paragraph openings from meaningful emphasis. Record the scan, line, exact letters or phrase, and any uncertainty. Attribute typography to the Odessa printing unless another witness establishes an earlier origin.
+- Keep the checked Hebrew plain. In `scripts/editorial.py` use `MARKS` for date words or quotations and `ACROSTICS` for individual initials. Mark only the contributing letters. The reader renders these in bold, adding italics and an underline for acrostic initials.
+- **Always explain every meaningful typographic distinction in a lettered translator’s note**, including repeated occurrences. A short link to the fuller explanation is fine. Use `data/en/part-NN.tn.json` with a letter key, 1-based `row`, unique English `after` phrase within a single aligned segment, and `html`. Explain the reading, biblical source or calculation and link the scan or parallel where helpful. Distinguish an uncertain interpretation from the visible print. A warning note alone does not replace this note.
+- Check that initials spell the proposed name and that the marked letters give the stated date. Compare עם נושע on scans 34 and 35 (נושע = 426). In תזכ״ה the ה can represent the millennium. For the sustained reuse of Job see [issue 2](https://github.com/openseforim/tzitzat-novel-tzvi/issues/2).
+- The build requires a lettered note in each marked paragraph. Manually confirm that it covers every marked phrase and that the badge, note and return link work.
+
+### Correspondence and document boundaries
+
+- Update `data/index/letters.json` for each new document or report. Preserve existing L numbers. Include sorting key, Hebrew and civil dates with uncertainties, sender, recipient, origin, destination, kind, short summary, part and a working paragraph link.
+- Compare the opening, signature, closing formula and return to narrative. Add confirmed complete paragraph ranges to `RANGES` in `scripts/editorial.py` as (first part, first row, last part, last row). Revisit documents that began in a previous installment. For an incomplete text, embedded excerpt or mid-paragraph transition, record what is known in the index without implying a false boundary.
+- Check the opening and closing labels against the Hebrew, including nested quotations. Follow links both ways between the text and `letters.html`.
+
+### People and allegiances
+
+- Update `data/index/people.json` for new figures and new evidence about existing figures. Check variant names before adding an entry. Include English and Hebrew names, position, a concise evidence statement and supporting [part, row] pairs.
+- Use Support, Opposition, Caution or inquiry, or Disputed or unclear. Identify whose judgment is being reported. A disputed signature alone does not establish allegiance. Describe changes over time, particularly before and after the conversion, and retain links to both stages.
+- Verify the evidence links on `names.html` and test English and Hebrew search. Check all three features after rebuilding. Confirm that the text and sentence alignment survive the changes and that published pages and downloads contain the corrected readings.

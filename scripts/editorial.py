@@ -15,7 +15,7 @@ MARKS = {
     (7, 8): "ישראל [נושע] בה",
     (8, 6): "משנת [והיתה] לה",
     (9, 4): "עם [נושע]",
-    (9, 7): "עם [בושע]",
+    (9, 7): "עם [נושע]",
     (10, 10): "בשנת י[שלומים]",
     (11, 1): "צדיק [מושיע]",
     (13, 3): "[כי ברן יחד]",
@@ -32,7 +32,7 @@ ACROSTICS = {
 }
 
 
-def emphasize(key, text):
+def emphasize(key, text, notes):
     patterns = [MARKS[key]] if key in MARKS else []
     if key == (14, 2):
         patterns.extend(["[ויסך בדלתים ים]", "[המימיך צוית בקר]"])
@@ -42,11 +42,14 @@ def emphasize(key, text):
     for words, locations in ACROSTICS.items():
         if key in locations:
             patterns.append(" ".join(f"[{w[0]}]{w[1:]}" for w in words.split()))
+    if patterns and not any(note["row"] == key[1] for note in notes.values()):
+        raise ValueError(f"Add a lettered note explaining the print at {key}")
     for marked in patterns:
         plain = marked.replace("[", "").replace("]", "")
         if text.count(plain) != 1:
             raise ValueError(f"Check Odessa emphasis at {key}: {plain}")
-        text = text.replace(plain, marked.replace("[", '<b class="odessa">').replace("]", "</b>"))
+        css = "odessa initial" if plain in ACROSTICS else "odessa"
+        text = text.replace(plain, marked.replace("[", f'<b class="{css}">').replace("]", "</b>"))
     return text
 
 
@@ -65,6 +68,18 @@ STYLE = """<style>
 .doc-open{border-top:1px solid var(--rule);margin-top:1.5rem}
 .doc-close{border-bottom:1px solid var(--rule);margin-bottom:1.5rem;text-align:right}
 .he b.odessa{font-weight:800}
+.he b.odessa.initial{font-style:italic;text-decoration:underline;text-underline-offset:.14em;
+  text-decoration-thickness:.08em;text-decoration-skip-ink:none}
+main sup.fn.tn{line-height:0;vertical-align:.45em;font-size:1em}
+main sup.fn.tn a,.tnotes li>a:first-child{font:600 .82rem/1 system-ui,sans-serif!important;
+  font-style:normal!important;color:var(--os-accent,#7a4b12)!important;
+  background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent);
+  border-radius:.35em;padding:.12em .32em;margin:0 .1em;text-decoration:none!important;letter-spacing:.01em}
+main sup.fn.tn a:is(:hover,:focus-visible),main sup.fn.tn:target a,.tnotes li>a:first-child:is(:hover,:focus-visible){
+  background:color-mix(in srgb,var(--os-accent,#7a4b12) 28%,transparent)}
+.tnotes li:target{border-inline-start:3px solid var(--os-accent,#7a4b12);padding-inline-start:.65em}
+.tnotes li>p:first-of-type{display:inline}
+.tnotes li,main sup.fn.tn{scroll-margin-top:6rem}
 </style>"""
 
 
@@ -103,7 +118,7 @@ def names_page(docs, config):
     page = oslib.HEAD.format(title=f"People — {config.SHORT}") + f"""
 <header class="chapter"><nav class="crumb"><span><a href="index.html">All parts</a> ·
 <a href="letters.html">Letters &amp; correspondents</a></span></nav><h1>People in the correspondence</h1>
-<p class="sub">Selected figures in Parts 1–19 · 1665–66</p></header>
+<p class="sub">Selected figures in Parts 1–{max(config.PARTS)} · 1665–66</p></header>
 <article style="max-width:48rem;margin:auto;padding:1rem;line-height:1.65">
 <p>How did people respond to Shabbetai Tzvi’s claims? Each entry describes the position taken or
 reported in the passages cited. A name on a disputed letter alone cannot establish allegiance.

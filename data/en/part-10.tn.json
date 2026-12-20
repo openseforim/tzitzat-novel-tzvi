@@ -13,5 +13,10 @@
     "row": 10,
     "after": "shall live by his faith",
     "html": "<p>The initials give <bdi lang=\"he\">צבי</bdi>. See <a href=\"part-08.html#tn-c\">the full Vision</a>.</p>"
+  },
+  "d": {
+    "row": 10,
+    "after": "yishlumim",
+    "html": "<p>In <bdi lang=\"he\">ישלומים</bdi> the larger type begins with <bdi lang=\"he\">ש</bdi>. Only <bdi lang=\"he\">שלומים</bdi> counts toward the year 5426. Compare <a href=\"part-06.html#u5\">the letter to Aboab</a>.</p>"
   }
 }
