@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "Leaves 34a–p. 104 (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = "Pages 72–104 (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -79,6 +79,9 @@ PARTS = {
     19: ("Sasportas replies to Joshua Nantua",
         "The Polish visitor, the believers’ explanations for the conversion and a reply signed by Isaac son of Raphael Minano (leaves 32b–34a)",
         ["p069+1", "p070", "p071", "p072-4"]),
+    20: ("Joseph Halevi replies to Nantua",
+        "The fast turned into a feast, the donkey on the ladder and the prophets of Gaza (scans 72–74)",
+        ["p072+4", "p073", "p074"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -129,7 +132,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Parts 1–19 (through the reports of Shabbetai Tzvi’s conversion and the reply to Joshua Nantua)",
+    "status_label": "In progress · Parts 1–20 (through the opening of Joseph Halevi’s reply to Nantua)",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",

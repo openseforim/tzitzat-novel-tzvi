@@ -516,5 +516,19 @@
     "summary": "The writer rebukes Nantua for his letter to Livorno and calls on him to seek forgiveness from the sages he insulted.",
     "part": 19,
     "row": "part-19.html#u2"
+  },
+  {
+    "id": "L38",
+    "sort_key": "1666-12-31z",
+    "date_he": "אחרי המרת שבתי צבי",
+    "date_ce": "After the conversion in September 1666, exact date unknown",
+    "sender": "Joseph Halevi, in the name of the Venetian sages",
+    "recipient": "Hoshea (Joshua) Nantua",
+    "origin": "Via Venice",
+    "destination": "Alexandria (inferred)",
+    "kind": "Reply (opening)",
+    "summary": "Halevi defends doubt, answers Nantua’s numerical arguments and challenges the claims for prophecy in Gaza.",
+    "part": 20,
+    "row": "part-20.html#u2"
   }
 ]
