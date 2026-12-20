@@ -18,6 +18,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import editorial
 import config as C  # noqa: E402
 from oskit import cite, oslib  # noqa: E402
 
@@ -47,7 +48,7 @@ def fmt_he(text, stem_for_calls):
 
 
 def toc_html():
-    link = ('<p class="about-link"><a href="letters.html">Letters &amp; correspondents index →</a></p>\n'
+    link = ('<p class="about-link"><a href="letters.html">Letters &amp; correspondents</a> · <a href="names.html">People by position →</a></p>\n'
             if (ROOT / "data" / "index" / "letters.json").exists() else "")
     return link + oslib.toc_parts(PARTS, C.REST)
 
@@ -221,9 +222,12 @@ def part_page(num):
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h, None), fmt_en(x)
+        he_html = editorial.emphasize((num, i), he_html)
         en_html = tn_calls(num, tn, i, en_html)
+        rows.append(editorial.boundary(num, i, True))
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
+        rows.append(editorial.boundary(num, i, False))
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
         x = re.sub(r"^\d+\)\s*", "", x)
@@ -244,7 +248,7 @@ def part_page(num):
     tn_rows = "\n".join(f'<li id="tn-{k}"><a href="#tnref-{k}">{k}</a> {v["html"]}</li>' for k, v in tn.items())
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num} · <a href="letters.html">Letters</a> · <a href="names.html">People</a></span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>{e(title)}</h1>
 <p class="sub">{e(subtitle)}</p>
@@ -254,8 +258,11 @@ in the Hebrew show where a scan page begins; they link to {C.SCAN_NAME}, and the
 the page beside the text. Jacob Emden's 1757 marginal notes appear as numbered notes below the text. References in
 <span class="ref">[gray brackets]</span> are the translator's{"; small letters (a, b) call the translator's notes at the foot of the page" if tn else ""}.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering or reading. The Hebrew (printed in Rashi script) was
-checked against the scan line by line; spelling and abbreviations are as printed.</p>
+checked against the scan line by line; spelling and abbreviations are as printed. Bold Hebrew marks selected acrostic initials, date words and passages from Job
+distinguished in the Odessa printing. Letter numbers and end labels are editorial additions for documents
+whose limits coincide with paragraph breaks.</p>
 </details>
+{editorial.STYLE}
 </header>
 <main class="prose">
 {chr(10).join(rows)}
@@ -280,6 +287,7 @@ def main():
     index_page(counts)
     background_page()
     letters_page()
+    editorial.names_page(DOCS, C)
     work_json()
 
 

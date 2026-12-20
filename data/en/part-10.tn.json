@@ -1,0 +1,17 @@
+{
+  "a": {
+    "row": 7,
+    "after": "upright faith",
+    "html": "<p>The initials spell <bdi lang=\"he\">שבתי צבי</bdi> as in the <a href=\"part-08.html#tn-e\">full letter</a>. Compare the two settings on <a href=\"scans/p032.jpg\">fol. 14a</a> and <a href=\"scans/p039.jpg\">fol. 17b</a>.</p>"
+  },
+  "b": {
+    "row": 8,
+    "after": "those signers",
+    "html": "<p>For the count of vavs in <i>Emet ve-Yatziv</i>, see <a href=\"part-08.html#tn-d\">the note on the full text</a>.</p>"
+  },
+  "c": {
+    "row": 10,
+    "after": "shall live by his faith",
+    "html": "<p>The initials give <bdi lang=\"he\">צבי</bdi>. See <a href=\"part-08.html#tn-c\">the full Vision</a>.</p>"
+  }
+}

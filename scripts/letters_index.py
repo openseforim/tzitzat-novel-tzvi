@@ -30,6 +30,7 @@ def build(root: Path, docs: Path, C):
     if not src.exists():
         return
     entries = sorted(json.loads(src.read_text(encoding="utf-8")), key=lambda x: x["sort_key"])
+    from editorial import RANGES
     rows = []
     by_sender = {}
     for x in entries:
@@ -42,12 +43,19 @@ def build(root: Path, docs: Path, C):
             who += f' <span class="kind">{e(x["kind"])}</span>'
         route = f'<span class="route">{e(x["origin"])} → {e(x["destination"])}</span>'
         part_lbl = f'Part {x["part"]}'
+        code = x["id"]
+        text_link = f'<a href="{e(x["row"])}">{part_lbl}</a>'
+        if code in RANGES:
+            p, a, q, b = RANGES[code]
+            text_link = f'<a href="part-{p:02}.html#u{a}">{p} §{a}</a>'
+            if (p, a) != (q, b):
+                text_link += f' – <a href="part-{q:02}.html#u{b}">{q} §{b}</a>'
         rows.append(
             f'<tr id="{e(x["id"])}">'
-            f'<td>{date_cell}</td>'
+            f'<td><small>{code}</small><br>{date_cell}</td>'
             f'<td>{who}<br>{route}</td>'
             f'<td>{e(x["summary"])}</td>'
-            f'<td><a href="{e(x["row"])}">{part_lbl}</a></td>'
+            f'<td>{text_link}</td>'
             f'</tr>'
         )
     corr_items = []
@@ -56,14 +64,13 @@ def build(root: Path, docs: Path, C):
         corr_items.append(f'<li><b>{e(sender)}</b> ({len(items)}): {links}</li>')
 
     page = oslib.HEAD.format(title=f"Letters & correspondents — {C.SHORT}") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Letters &amp; correspondents</span></nav>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Letters &amp; correspondents · <a href="names.html">People</a></span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>Letters &amp; correspondents</h1>
 <p class="sub">Chronological index of letters, dispatches, and replies across Parts 1–{max(C.PARTS)} (1665–1666)</p>
 <details class="about"><summary>About this index</summary>
 <p class="meta">{len(entries)} dated and embedded documents indexed across Parts 1–{max(C.PARTS)}. Dates follow the
-Jewish calendar and verified common-era equivalents; where a letter opens in one part and closes in a later part (as
-Sasportas's long epistle to Joseph Halevi across Parts 4–5), links point to both anchors as noted.</p>
+Jewish calendar. Paragraph ranges link to the first and last paragraphs of selected complete documents. Other links lead to a report, introduction or passage containing the document.</p>
 </details>
 {STYLE}
 </header>
