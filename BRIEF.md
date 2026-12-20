@@ -116,6 +116,8 @@ Review all three items below alongside the scans, including both sides of a shar
 
 ### Translation terminology
 
+Transliterate and italicize chapter names throughout the translation and notes, e.g. *Ve’ellu Megalleḥin* and *Ellu Hen Ha-Lokin*. Keep numbered chapter references in English.
+
 Use *Ra‘aya Meheimna* for רעיא מהימנא. Render kabbalistic קליפה as “husk” and קליפות as “husks”.
 
 ### People and allegiances
