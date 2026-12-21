@@ -1,0 +1,42 @@
+{
+  "a": {
+    "row": 1,
+    "after": "he had gone to Salonika",
+    "html": "<p><b>The order of events.</b> Sasportas has already followed Nathan from Smyrna to Chios. He now goes back to Salonika and Bursa, then brings the account through Smyrna to Chios a second time.</p>"
+  },
+  "b": {
+    "row": 1,
+    "after": "a court record",
+    "html": "<p><b>A document omitted here.</b> The separate left column on <a href=\"scans/p080.jpg\">scan 80</a> explains why the reader is referred elsewhere for the examination. The letter below is a later communication about the fast. Its reference to an oath is relevant to the examination, but it is not a transcript of it.</p>"
+  },
+  "c": {
+    "row": 2,
+    "after": "the fast of the Seventeenth of Tammuz",
+    "html": "<p><b>The name of the fast and its observance.</b> In the year inferred from the sequence of the correspondence, 17 Tammuz 5427 fell on Saturday, 9 July 1667. The fast would ordinarily be observed on Sunday 10 July (<a href=\"https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקנ_ג\">Shulḥan Arukh, Oraḥ Ḥayyim 550:3</a>). The document names the fast repeatedly but gives no weekday or year.</p>"
+  },
+  "d": {
+    "row": 2,
+    "after": "their decree of excommunication",
+    "html": "<p><b>The letters of the ban.</b> <bdi lang=\"he\">נח״ש</bdi> on <a href=\"scans/p080.jpg\">scan 80</a> likely stands for <i>niddui</i>, <i>ḥerem</i> and <i>shammata</i>. Compare the same three terms in the <a href=\"part-23.html#u2\">Egyptian ban</a>. The letters also spell “snake.”</p>"
+  },
+  "e": {
+    "row": 4,
+    "after": "on his authority and not on ours",
+    "html": "<p><b>Who took the initiative?</b> Sasportas says the community approached the convert through an intermediary. The signatories present the people as consulting him because they feared the rabbis’ threatened ban. Both accounts distinguish observance of the fast from acceptance of rabbinic authority.</p>"
+  },
+  "f": {
+    "row": 4,
+    "after": "four hundred",
+    "html": "<p><b>The prisoner.</b> The man handed over is Cario, who would exhibit the order but refused to surrender it to the rabbis. The letter borrows the “company of evil angels” from a psalm about the plagues and the “man appointed for the purpose” from the ritual of the scapegoat. The first-person speaker below is someone else.</p>"
+  },
+  "g": {
+    "row": 4,
+    "after": "He erased what had been written there and wrote my name",
+    "html": "<p><b>Who changed the book?</b> The writers refer to Shabbetai as “that man.” In the speech they attribute to him, Nathan is the last named actor before <bdi lang=\"he\">ומחק … וכתב שמי</bdi> (<a href=\"scans/p081.jpg\">scan 81, lines 12–14</a>). Yakhini is blamed separately two lines later. In the <a href=\"part-19.html#fn-1\">gloss in Part 19</a>, Yakhini is the apparent subject of the erasure. These are two attributions of blame. Neither establishes that an erasure is visible in any surviving copy.</p>"
+  },
+  "h": {
+    "row": 4,
+    "after": "the sage Yakhini",
+    "html": "<p><b>What the book said.</b> Compare <a href=\"part-05.html#u3\">Part 5</a>, <a href=\"part-08.html#u2\">the Vision of Abraham</a> and <a href=\"part-10.html#u10\">Part 10</a>. The reported speech keeps Mordecai’s name, omits the birth year and immediately identifies the son as Israel’s redeemer. It gives no title for the book. The superscription “Vision of Abraham” cannot be supplied on this evidence alone.</p>"
+  }
+}

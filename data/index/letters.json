@@ -530,5 +530,33 @@
     "summary": "Halevi questions the prophets, lists the losses of believers and asks whose martyrs count. Signed in Venice, Part 22, §3.",
     "part": 20,
     "row": "part-20.html#u2"
+  },
+  {
+    "id": "L39",
+    "sort_key": "1667-01-22",
+    "date_he": "בסדר ואזכור את בריתי שנת תזכה בשפטך (וארא, תכ״ז)",
+    "date_ce": "16–22 January 1667 (week of Va’era)",
+    "sender": "Five rabbis of Egypt",
+    "recipient": "Sephardi and Ashkenazi judges and the community of Amsterdam",
+    "origin": "Egypt",
+    "destination": "Amsterdam",
+    "kind": "Communal letter",
+    "summary": "The signatories report their ban on Shabbetai Tzvi, Nathan, Mattathias and Jacob Pallache. They urge Amsterdam to follow suit and seek out the movement’s writings.",
+    "part": 23,
+    "row": "part-23.html#u1"
+  },
+  {
+    "id": "L40",
+    "sort_key": "1667-07-09",
+    "date_he": "סביב י״ז בתמוז, כנראה תכ״ז",
+    "date_ce": "Around July 1667 (inferred from the fast, letter undated)",
+    "sender": "Rabbis of Adrianople",
+    "recipient": "Rabbis and communal representatives of Constantinople",
+    "origin": "Adrianople",
+    "destination": "Constantinople",
+    "kind": "Communal letter",
+    "summary": "The signers describe rival orders concerning the fast, the detention of Cario and a statement by Shabbetai about a book allegedly altered by Nathan. Copied by Elimelech.",
+    "part": 24,
+    "row": "part-24.html#u3"
   }
 ]
