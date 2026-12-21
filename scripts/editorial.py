@@ -26,6 +26,8 @@ MARKS = {
     (16, 3): "ובשנת [והיתה]",
     (19, 8): "בכה [תבכה]",
     (22, 3): '[תור"קו] כמנין [שבת"י]',
+    (25, 5): "בשנת [המשביע] בטוב",
+    (25, 6): 'ובשנת [ושמו"עה] טובה',
     (23, 3): "שנת [תזכה] בשפטך",
 }
 ACROSTICS = {
@@ -57,6 +59,7 @@ def emphasize(key, text, notes):
 
 # Only complete documents with boundaries at paragraph breaks.
 RANGES = {
+    "L41": (25, 3, 25, 6), "L42": (25, 5, 25, 5),
     "L02": (4, 2, 4, 3), "L12": (3, 15, 3, 15), "L13": (3, 9, 3, 10),
     "L15": (7, 2, 7, 2), "L16": (7, 4, 7, 8), "L17": (4, 6, 5, 3),
     "L18": (8, 2, 8, 4), "L19": (8, 6, 8, 6), "L20": (8, 8, 8, 8),
@@ -115,13 +118,15 @@ def names_page(docs, config):
             f'<li><b>{escape(name)}</b> · <bdi lang="he">{escape(hebrew)}</bdi><br>'
             f'{escape(evidence)} <small>{" · ".join(links)}</small></li>')
     nav, sections = [], []
-    for i, stance in enumerate(("Support", "Opposition", "Caution or inquiry", "Disputed or unclear")):
+    for i, stance in enumerate(("Support", "Opposition", "Caution or inquiry", "Disputed or unclear", "Support followed by opposition")):
+        if stance not in groups:
+            continue
         nav.append(f'<a href="#group{i}">{stance} ({len(groups[stance])})</a>')
         sections.append(f'<section id="group{i}"><h2>{stance}</h2><ul>{"".join(groups[stance])}</ul></section>')
     page = oslib.HEAD.format(title=f"People — {config.SHORT}") + f"""
 <header class="chapter"><nav class="crumb"><span><a href="index.html">All parts</a> ·
 <a href="letters.html">Letters &amp; correspondents</a></span></nav><h1>People in the correspondence</h1>
-<p class="sub">Selected figures in Parts 1–{max(config.PARTS)} · 1665–66</p></header>
+<p class="sub">Selected figures in Parts 1–{max(config.PARTS)} · 1665–67</p></header>
 <article style="max-width:48rem;margin:auto;padding:1rem;line-height:1.65">
 <p>How did people respond to Shabbetai Tzvi’s claims? Each entry describes the position taken or
 reported in the passages cited. A name on a disputed letter alone cannot establish allegiance.

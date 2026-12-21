@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "Pages 78–104 (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = "From leaf 40a onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -94,6 +94,9 @@ PARTS = {
     24: ("Who ordered the fast?",
         "Nathan’s flight, a withheld decree and Shabbetai’s account of the altered book at Adrianople (scans 79–81)",
         ["p079+2", "p080", "p081-1"]),
+    25: ("We all went astray",
+        "Smyrna retracts its support, encloses the Constantinople letter and orders Tire to fast (scans 81–82)",
+        ["p081+1", "p082-3"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -144,7 +147,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Parts 1–20 (through the opening of Joseph Halevi’s reply to Nantua)",
+    "status_label": f"In progress · Parts 1–{max(PARTS)}",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",

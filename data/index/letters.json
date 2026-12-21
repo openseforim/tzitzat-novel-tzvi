@@ -558,5 +558,33 @@
     "summary": "The signers describe rival orders concerning the fast, the detention of Cario and a statement by Shabbetai about a book allegedly altered by Nathan. Copied by Elimelech.",
     "part": 24,
     "row": "part-24.html#u3"
+  },
+  {
+    "id": "L41",
+    "sort_key": "1667-07-30",
+    "date_he": "בסדר ויברך אתכם, ושמו״עה טובה (דברים תכ״ז)",
+    "date_ce": "24–30 July 1667 (week of Devarim)",
+    "sender": "Ḥayyim Benveniste and four colleagues",
+    "recipient": "Community and elders of Tire",
+    "origin": "Pınarbaşı near Smyrna",
+    "destination": "Tire",
+    "kind": "Circular with enclosure",
+    "summary": "The Smyrna signers acknowledge having celebrated the previous Ninth of Av. They now demand full observance of the fast and ask to be sent the names of dissenters. Includes L42.",
+    "part": 25,
+    "row": "part-25.html#u3"
+  },
+  {
+    "id": "L42",
+    "sort_key": "1667-07-29",
+    "date_he": "המשביע בטוב עדייך (תכ״ז)",
+    "date_ce": "1666/67, before the Smyrna circular (exact date unknown)",
+    "sender": "Ten Constantinople rabbis",
+    "recipient": "Ḥayyim Benveniste and the judges of Smyrna",
+    "origin": "Constantinople",
+    "destination": "Smyrna",
+    "kind": "Enclosure in L41",
+    "summary": "The signers report Nathan’s examination and oath, deny ever accepting his claims and threaten to have the ringleaders brought to Constantinople in chains.",
+    "part": 25,
+    "row": "part-25.html#u5"
   }
 ]

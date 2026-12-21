@@ -1,0 +1,42 @@
+{
+  "a": {
+    "row": 1,
+    "after": "still mustering and conspiring",
+    "html": "<p><b>Another messenger.</b> Sasportas borrows the refrain of Job’s successive disasters (Job 1:16–18). The marks in <bdi lang=\"he\">מצב״אים ומקש״רים</bdi> on <a href=\"scans/p081.jpg\">scan 81</a> interrupt the verbs for gathering and conspiring. The first may echo Tzvi’s name. The marks do not give a clear second name.</p>"
+  },
+  "b": {
+    "row": 1,
+    "after": "under threat of excommunication",
+    "html": "<p><b>The ban.</b> The print uses <bdi lang=\"he\">נח״ש</bdi>, probably <i>niddui</i>, <i>ḥerem</i> and <i>shammata</i>. See <a href=\"part-24.html#tn-d\">Part 24</a> and the decree below.</p>"
+  },
+  "c": {
+    "row": 4,
+    "after": "we all went astray like sheep",
+    "html": "<p><b>Who is speaking?</b> The admission comes from the Smyrna signatories. The Constantinople rabbis whose letter they enclose in §5 say that they dismissed Nathan from the beginning. Smyrna resumes speaking at §6. Compare <a href=\"part-03.html#u13\">the account of Lapapa’s removal</a>.</p>"
+  },
+  "d": {
+    "row": 5,
+    "after": "ringleaders of Peor",
+    "html": "<p><b>Peor.</b> The printed <bdi lang=\"he\">ראשי הפעו״ר</bdi> recalls the order to take the leaders of the people after Israel joined in the worship of Baal Peor (Numbers 25:3–4). The expression casts the contemporary offenders in the role of the biblical idolaters.</p>"
+  },
+  "e": {
+    "row": 5,
+    "after": "Who satisfies you with good things",
+    "html": "<p><b>Constantinople’s date.</b> In the quotation from Psalm 103:5 the first word <bdi lang=\"he\">המשביע</bdi> gives 5 + 40 + 300 + 2 + 10 + 70 = 427, hence 5427. The reader emphasizes the calculated word on <a href=\"scans/p082.jpg\">scan 82, line 18</a>. The other words of the verse are outside the sum. Compare the second date in §6.</p>"
+  },
+  "f": {
+    "row": 5,
+    "after": "Caleb son of our teacher Rabbi Samuel",
+    "html": "<p><b>Two recurring signatures.</b> Yom Tov Ben Yakar and Caleb ben Samuel also appear in the <a href=\"part-08.html#u8\">disputed Constantinople endorsement</a> and the <a href=\"part-16.html#u3\">request for an investigation</a>. Their presence here establishes the position taken in this later letter. It cannot settle the circumstances of the earlier signatures.</p>"
+  },
+  "g": {
+    "row": 6,
+    "after": "all five obligatory forms of self-denial",
+    "html": "<p><b>Observance of the fast.</b> The five restrictions concern eating and drinking, washing, anointing, wearing sandals and marital relations (compare Yoma 73b and Ta‘anit 30a). The decree again uses <bdi lang=\"he\">נח״ש</bdi>. As with <a href=\"part-24.html#tn-c\">17 Tammuz</a>, 9 Av fell on the Sabbath in 5427. The ordinary day of fasting was Sunday 31 July.</p>"
+  },
+  "h": {
+    "row": 6,
+    "after": "and good news",
+    "html": "<p><b>Smyrna’s date.</b> The print marks <bdi lang=\"he\">ושמו״עה</bdi> in the phrase from Proverbs 25:25 (<a href=\"scans/p082.jpg\">scan 82, line 31</a>). Including the initial conjunction, 6 + 300 + 40 + 6 + 70 + 5 = 427. The same year as §5 is independently indicated by a different word. “May He bless you” identifies <i>Devarim</i>, read on Saturday 9 Av 5427 (30 July 1667). The week gives a range for the circular. The enclosed letter gives no week.</p>"
+  }
+}

@@ -5,8 +5,8 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/)**
 
-- **Status:** In progress · Parts 1–12 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, and Gallipoli reports)
-- **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>.
+- **Status:** In progress · Parts 1–25
+- **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>. DOI: [10.5281/zenodo.25419212](https://doi.org/10.5281/zenodo.25419212)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/tzitzat-novel-tzvi/issues) on this repository.
 <!-- end of top block -->
 
@@ -26,10 +26,23 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 | 10 | Epistle to the rabbis of Smyrna (Aaron Lapapa and Solomon Algazi) | `p036+1`–`p041-1` (leaves 16a–18b) | Published (17-Dec-2026): 10 units, 111 sentence pairs, 7,402 En words, 14 `⚠` notes |
 | 11 | Correspondence with Rabbi Raphael Supino of Livorno | `p041+1`–`p045-1` (leaves 18b–20b) | Published (17-Dec-2026): 5 units, 84 sentence pairs, 4,958 En words, 18 `⚠` notes |
 | 12 | Imprisonment at Gallipoli, the Polish scholars' visit, and Sasportas's dream | `p045+1`–`p047-3` (leaves 20b–21b) | Published (17-Dec-2026): 8 units, 59 sentence pairs, 3,419 En words, 1 Emden note, 9 `⚠` notes |
+| 13 | [Sasportas questions Raphael Supino about the evidence](https://openseforim.org/tzitzat-novel-tzvi/part-13.html) | `p047+3`–`p050-1` | 3 bilingual units |
+| 14 | [Sasportas on the arrest and the signs of redemption](https://openseforim.org/tzitzat-novel-tzvi/part-14.html) | `p050+1`–`p055-2` | 7 bilingual units |
+| 15 | [Sasportas concludes his reply to Supino](https://openseforim.org/tzitzat-novel-tzvi/part-15.html) | `p055+2`–`p059-2` | 9 bilingual units |
+| 16 | [An inquiry from Constantinople and a petition from Amsterdam](https://openseforim.org/tzitzat-novel-tzvi/part-16.html) | `p059+2`–`p062-3` | 8 bilingual units |
+| 17 | [The Ninth of Av proclaimed a festival](https://openseforim.org/tzitzat-novel-tzvi/part-17.html) | `p062+3`–`p066-2` | 10 bilingual units |
+| 18 | [Joseph Halevi reports the conversion of Shabbetai Tzvi](https://openseforim.org/tzitzat-novel-tzvi/part-18.html) | `p066+2`–`p069-1` | 5 bilingual units |
+| 19 | [Sasportas replies to Joshua Nantua](https://openseforim.org/tzitzat-novel-tzvi/part-19.html) | `p069+1`–`p072-4` | 10 bilingual units |
+| 20 | [Joseph Halevi replies to Nantua](https://openseforim.org/tzitzat-novel-tzvi/part-20.html) | `p072+4`–`p074` | 7 bilingual units |
+| 21 | [The crown of fire and the cost of belief](https://openseforim.org/tzitzat-novel-tzvi/part-21.html) | `p075`–`p077-1` | 4 bilingual units |
+| 22 | [Whose martyrs will be avenged?](https://openseforim.org/tzitzat-novel-tzvi/part-22.html) | `p077+1`–`p078-2` | 4 bilingual units |
+| 23 | [The Egyptian rabbis ask Amsterdam to enforce the ban](https://openseforim.org/tzitzat-novel-tzvi/part-23.html) | `p078+2`–`p079-2` | 3 bilingual units |
+| 24 | [Who ordered the fast?](https://openseforim.org/tzitzat-novel-tzvi/part-24.html) | `p079+2`–`p081-1` | 4 bilingual units |
+| 25 | [We all went astray](https://openseforim.org/tzitzat-novel-tzvi/part-25.html) | `p081+1`–`p082-3` | 6 bilingual units |
 
-Total published: 12 parts (`p007`–`p047-3`, leaves 1b–21b), 116 units, 880 sentence pairs, 52,964 English words, 3 Jacob Emden notes, 126 `⚠` notes, and 30 documents in [the Letters & Correspondents index](https://openseforim.org/tzitzat-novel-tzvi/letters.html).
+The reader includes Parts 1–25, with 205 bilingual units, 42 entries in [Letters & Correspondents](https://openseforim.org/tzitzat-novel-tzvi/letters.html) and 64 entries in [People](https://openseforim.org/tzitzat-novel-tzvi/names.html).
 
-Not translated yet: `p047+3`–`p107` (leaves 21b–p. 104: Sasportas's extended reply to Raphael Supino, further letters and replies of 1666–1668, and Jacob Emden's closing excerpts).
+Part 26 resumes at `p082+3` (40a), beginning וידע כל איש ישראל. The rest of the Hebrew page has been transcribed for the continuation. The passage continues on scan 83.
 
 ## Sources
 
