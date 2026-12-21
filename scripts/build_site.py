@@ -88,7 +88,7 @@ def tn_calls(num, tn, row, en_html):
     for k, v in tn.items():
         if v["row"] != row:
             continue
-        anchor = e(v["after"], quote=False)
+        anchor = fmt_en(v["after"]) if "[" in v["after"] else e(v["after"], quote=False)
         if anchor not in en_html:
             sys.exit(f"part {num}: translator's note {k}: '{v['after']}' is not in row {row}")
         en_html = en_html.replace(anchor, anchor + f'<sup class="fn tn" id="tnref-{k}"><a href="#tn-{k}"'
