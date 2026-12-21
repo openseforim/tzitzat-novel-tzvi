@@ -79,6 +79,11 @@ def tn_load(num):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
+def tn_html(note):
+    """Use the reader’s citation popup for plain Sefaria links in lettered notes."""
+    return note["html"].replace(f'<a href="{cite.URL}', f'<a class="ref" href="{cite.URL}')
+
+
 def tn_calls(num, tn, row, en_html):
     for k, v in tn.items():
         if v["row"] != row:
@@ -262,7 +267,7 @@ def part_page(num):
         f' — {cite.link(italics(e(v["note"], quote=False)))}</li>'
         for k, v in warn.items()
     )
-    tn_rows = "\n".join(f'<li id="tn-{k}"><a href="#tnref-{k}">{k}</a> {v["html"]}</li>' for k, v in tn.items())
+    tn_rows = "\n".join(f'<li id="tn-{k}"><a href="#tnref-{k}">{k}</a> {tn_html(v)}</li>' for k, v in tn.items())
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num} · <a href="letters.html">Letters</a> · <a href="names.html">People</a></span></nav>
