@@ -1,0 +1,47 @@
+{
+  "a": {
+    "after": "an attack of paralysis",
+    "html": "<p>The printed term הפירלי״זיאה appears to represent a Romance word for paralysis. This is Sasportas’s account of the illness. The precise diagnosis is uncertain.</p>",
+    "row": 2
+  },
+  "b": {
+    "row": 3,
+    "after": "worthless physicians",
+    "html": "<p><b>Three biblical diagnoses.</b> Sasportas moves from the superficial treatment of a wound in Jeremiah 6:14 to King Asa’s reliance on physicians in 2 Chronicles 16:12. He ends with Job’s rebuke to his friends, רופאי אליל, “worthless physicians” (<a href=\"https://www.sefaria.org/Job.13.4\">Job 13:4</a>). The doctors here had vouched for the messianic claim.</p>"
+  },
+  "c": {
+    "after": "only the ways of the Amorites",
+    "html": "<p>Compare Shabbat 67a, where a practice with a therapeutic purpose is exempt from the prohibition against ‘the ways of the Amorites,’ a rabbinic term for superstitious practices. Sasportas turns the distinction against the physicians who supported the movement.</p>",
+    "row": 3
+  },
+  "d": {
+    "after": "the side rails of a bed",
+    "html": "<p>The print marks הנב״לים, ארו״כות and המ״טה. The bed’s side rails, <i>arukhot</i>, recall ארוכה, ‘healing’ (compare Jeremiah 30:17). The medical joke extends into an image of a house about to collapse. The reason for each individual mark remains uncertain.</p>",
+    "row": 3
+  },
+  "e": {
+    "after": "completing a quorum of ten",
+    "html": "<p>Rabbi Eliezer freed a slave to complete the ten needed for communal prayer. The example turns on the duty to retain slaves in perpetuity under Leviticus 25:46.</p>",
+    "row": 4
+  },
+  "f": {
+    "after": "Lending at interest to a gentile",
+    "html": "<p>Emden’s marginal objection begins alongside this example on <a href=\"scans/p088.jpg\">scan 88</a>. His alternative example, the <i>prozbul</i>, allows a creditor to collect a debt after the sabbatical year. The printed abbreviation דאר״ן suggests Rav Naḥman. The text of <a href=\"https://www.sefaria.org/Gittin.36b\">Gittin 36b</a> attributes the remark about the judges to Samuel.</p>",
+    "row": 6
+  },
+  "g": {
+    "after": "a drop of ink the size of a mustard seed",
+    "html": "<p><b>Ink for blood.</b> In <a href=\"https://www.sefaria.org/Berakhot.31a\">Berakhot 31a</a> the women of Israel count seven clean days even after seeing a drop of blood the size of a mustard seed. Sasportas substitutes the sages for the women and ink for blood. His point is how slowly a scholar should proceed before committing a ruling to paper.</p>",
+    "row": 8
+  },
+  "h": {
+    "after": "half bricks",
+    "html": "<p>The opening adapts Psalm 84:2. The building materials recall the list in <a href=\"https://www.sefaria.org/Mishnah_Bava_Batra.1.1\">Mishnah Bava Batra 1:1</a>. Compare the letter to Venice mentioned in <a href=\"part-26.html#u5\">Part 26</a>.</p>",
+    "row": 8
+  },
+  "i": {
+    "after": "She weeps bitterly",
+    "html": "<p><b>The date.</b> In בכה תבכה (<a href=\"scans/p089.jpg\">scan 89</a>), the Odessa printing sets תבכה in square type. Its letters give 400 + 2 + 20 + 5 = 427, hence 5427. The quotation from Leviticus 4:13 places the signature in the week of <i>Vayikra</i>, 20–26 March 1667. The words about collective guilt are also a pointed ending to a dispute about a communal decision.</p>",
+    "row": 9
+  }
+}

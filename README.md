@@ -5,7 +5,7 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/)**
 
-- **Status:** In progress · Parts 1–27
+- **Status:** In progress · Parts 1–29
 - **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>. DOI: [10.5281/zenodo.25419212](https://doi.org/10.5281/zenodo.25419212)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/tzitzat-novel-tzvi/issues) on this repository.
 <!-- end of top block -->
@@ -41,8 +41,10 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 | 25 | [We all went astray](https://openseforim.org/tzitzat-novel-tzvi/part-25.html) | `p081+1`–`p082-3` | 6 bilingual units |
 | 26 | [The fast in North Africa and the blessing in Amsterdam](https://openseforim.org/tzitzat-novel-tzvi/part-26.html) | `p082+3`–`p084-2` | 5 bilingual units |
 | 27 | [Five explanations for the conversion](https://openseforim.org/tzitzat-novel-tzvi/part-27.html) | `p084+2`–`p085-2` | 3 bilingual units |
+| 28 | [The ship from Smyrna reaches Livorno](https://openseforim.org/tzitzat-novel-tzvi/part-28.html) | `p085+2`–`p087-1` | 5 bilingual units |
+| 29 | [Seven clean days for a drop of ink](https://openseforim.org/tzitzat-novel-tzvi/part-29.html) | `p087+1`–`p089-4` | 9 bilingual units |
 
-The reader includes Parts 1–27, with 213 bilingual units, 45 entries in [Letters & Correspondents](https://openseforim.org/tzitzat-novel-tzvi/letters.html) and 67 entries in [People](https://openseforim.org/tzitzat-novel-tzvi/names.html).
+The reader includes Parts 1–29, with 227 bilingual units, 46 entries in [Letters & Correspondents](https://openseforim.org/tzitzat-novel-tzvi/letters.html) and 69 entries in [People](https://openseforim.org/tzitzat-novel-tzvi/names.html).
 
 Part 26 resumes at `p082+3` (40a), beginning וידע כל איש ישראל. The rest of the Hebrew page has been transcribed for the continuation. The passage continues on scan 83.
 

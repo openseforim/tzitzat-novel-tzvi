@@ -126,5 +126,5 @@ Use *Ra‘aya Meheimna* for רעיא מהימנא. Render kabbalistic קליפה
 - Use Support, Opposition, Caution or inquiry, or Disputed or unclear. Identify whose judgment is being reported. A disputed signature alone does not establish allegiance. Describe changes over time, particularly before and after the conversion, and retain links to both stages.
 - Verify the evidence links on `names.html` and test English and Hebrew search. Check all three features after rebuilding. Confirm that the text and sentence alignment survive the changes and that published pages and downloads contain the corrected readings.
 
-### Resume after Part 27
-Part 28 starts at `p085+2`, איברא דלע״ד, in Joseph Halevi’s letter (L45). The checked p085 file has only the first line after the break as a locator. Complete it from the scan, including the two-column marginal material. The signature is on p087 before וזאת תשובתי. Once the closing row is known, add the range for L45, update its index description and revisit the note at Part 27, note a. The North African and Amsterdam reports L43–44 include transitions inside paragraphs.
+### Resume after Part 29
+Part 30 starts at `p089+4`, ונחזור לענין המומר, following Sasportas’s signature. Only a locator for the first line after the break is present. Complete p089 from the scan. L45 and L46 close on scans 87 and 89 respectively. Emden’s note beginning on p085 ends with the short line at upper right on p086, included in p085 for the reader.

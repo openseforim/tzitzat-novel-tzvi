@@ -1,16 +1,16 @@
 [
-  ["Shabbetai Tzvi", "שבתי צבי", "Support", "The messianic claimant. His circular orders the celebration of the Ninth of Av as his birthday.", [[12, 6], [17, 3], [23, 2], [24, 4], [26, 2], [27, 2]]],
-  ["Nathan of Gaza", "נתן העזתי", "Support", "Nathan Benjamin names Shabbetai Tzvi as the coming deliverer in his letter to Amsterdam.", [[4, 2], [4, 3], [21, 2], [22, 1], [23, 2], [24, 1], [24, 4], [25, 4], [26, 4], [27, 2]]],
+  ["Shabbetai Tzvi", "שבתי צבי", "Support", "The messianic claimant. His circular orders the celebration of the Ninth of Av as his birthday.", [[12, 6], [17, 3], [23, 2], [24, 4], [26, 2], [27, 2], [28, 3], [28, 5]]],
+  ["Nathan of Gaza", "נתן העזתי", "Support", "Nathan Benjamin names Shabbetai Tzvi as the coming deliverer in his letter to Amsterdam.", [[4, 2], [4, 3], [21, 2], [22, 1], [23, 2], [24, 1], [24, 4], [25, 4], [26, 4], [27, 2], [28, 5]]],
   ["Joshua Nantua", "יהושע ננטוא", "Support", "Urges the Livorno community to accept the messianic claims. His name also appears as Hoshea.", [[7,3],[7,6],[19,2],[21,2],[22,3]]],
-  ["Isaac Nahar", "יצחק נהר", "Support", "Dates his letter from Amsterdam to the first year of the Messiah’s reign. Halevi places him among those who denied the conversion.", [[3, 10], [16, 4], [27, 1], [27, 2], [27, 3]]],
+  ["Isaac Nahar", "יצחק נהר", "Support", "Dates his letter from Amsterdam to the first year of the Messiah’s reign. Halevi places him among those who denied the conversion.", [[3, 10], [16, 4], [27, 1], [27, 2], [27, 3], [28, 4], [28, 5], [29, 3]]],
   ["Raphael Supino", "רפאל סופינו", "Support", "Sasportas calls him the leading believer in Livorno and reproduces his defense of the movement. Halevi attributes to him the teaching that Shabbetai entered the husks to subdue them.", [[11, 1], [11, 3], [11, 5], [27, 2]]],
   ["Abraham Yakhini", "אברהם היכיני", "Support", "Sasportas describes him as an ally of Nathan and Shabbetai. The attribution of the Constantinople endorsement is disputed.", [[8,5],[8,8],[10,8],[19,7],[24,4]]],
   ["Ḥayyim Benveniste", "חיים בנבנשתי", "Support followed by opposition", "Reportedly installed in Lapapa’s place by Shabbetai. He signs the Smyrna retraction and certifies the copy ordering full observance of the fast.", [[3, 13], [20, 4], [25, 1], [25, 4], [25, 6], [26, 2]]],
-  ["Benjamin Mussafia", "בנימין מוספיה", "Support", "The physician is named first in the Keter Torah academy’s appeal to its king.", [[16,4],[16,7]]],
+  ["Benjamin Mussafia", "בנימין מוספיה", "Support", "The physician is named first in the Keter Torah academy’s appeal to its king.", [[16, 4], [16, 7], [29, 3]]],
   ["Moses Gabbai Henriques", "משה גבאי אינריקים", "Support", "Named among the signers of the Keter Torah letter professing belief.", [[16,5],[16,7]]],
   ["Moses Nahar", "משה נהר", "Support", "Named alongside Mussafia and Gabbai Henriques in the academy’s declaration.", [[16,6],[16,7]]],
-  ["Jacob Sasportas", "יעקב ששפורטש", "Opposition", "Compiler of the collection. Challenges Nathan’s authority and contests the evidence sent from Constantinople.", [[4,11],[8,9],[10,8]]],
-  ["Joseph Halevi", "יוסף הלוי", "Opposition", "The Livorno rabbi defends his public criticism and denies altering Shalom ben Joseph’s report.", [[4, 1], [18, 2], [18, 3], [20, 1], [22, 3], [22, 4], [27, 1], [27, 3]]],
+  ["Jacob Sasportas", "יעקב ששפורטש", "Opposition", "Compiler of the collection. Challenges Nathan’s authority and contests the evidence sent from Constantinople.", [[4, 11], [8, 9], [10, 8], [29, 1], [29, 9]]],
+  ["Joseph Halevi", "יוסף הלוי", "Opposition", "The Livorno rabbi defends his public criticism and denies altering Shalom ben Joseph’s report.", [[4, 1], [18, 2], [18, 3], [20, 1], [22, 3], [22, 4], [27, 1], [27, 3], [28, 5], [29, 1]]],
   ["Aaron Lapapa", "אהרן לפאפא", "Opposition", "Reportedly refused to kiss Shabbetai’s hands and lost his position in Smyrna.", [[3, 13], [10, 2], [25, 1]]],
   ["Solomon Algazi", "שלמה אלגאזי", "Opposition", "Resisted the abolition of the fast in Smyrna, according to the report reproduced here.", [[3,13],[10,2]]],
   ["Isaac ben Raphael Minano", "יצחק בן רפאל מינאנו", "Opposition", "His signature closes the polemic against Nantua that Sasportas introduces as his own reply.", [[19,2],[19,8]]],
@@ -65,5 +65,7 @@
   ["Benjamin ben Judah Roditi", "בנימין בן יהודה רודיטי", "Opposition", "Signs the Smyrna circular ordering observance of the fast. The admission of past error is collective.", [[25, 4], [25, 6]]],
   ["Maimon Ḥiyya", "מיימון חייא", "Opposition", "Sasportas’s pupil urges him to answer the Amsterdam critics of his ruling.", [[26, 4]]],
   ["David de Mercado", "דוד די מירקאדו", "Disputed or unclear", "Sasportas addresses him in the dispute over the weekly priestly blessing. The account does not establish his personal belief.", [[26, 4]]],
-  ["Pereira (given name withheld)", "פלו׳ פיריירה", "Support", "An Amsterdam man of wealth then in Venice, according to Halevi, who places him among those denying the conversion.", [[27, 2]]]
+  ["Pereira (given name withheld)", "פלו׳ פיריירה", "Support", "An Amsterdam man of wealth then in Venice, according to Halevi, who places him among those denying the conversion.", [[27, 2]]],
+  ["Moses Pinheiro", "משה פיניירו", "Support", "Halevi calls him a longtime associate of Shabbetai and quotes his account of the conversion as an illness from which recovery was expected.", [[28, 5]]],
+  ["Jacob Halevi", "יעקב הלוי", "Disputed or unclear", "Joseph Halevi’s late teacher. Sasportas recalls his respect for earlier rulings. The letter gives no evidence of his position on the movement.", [[29, 5]]]
 ]

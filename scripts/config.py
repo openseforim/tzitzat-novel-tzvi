@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "From leaf 41b onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = "From leaf 43b onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -103,6 +103,12 @@ PARTS = {
     27: ("Five explanations for the conversion",
         "Joseph Halevi reports from Livorno on the rival accounts and how his colleagues obtained his signature (scans 84–85)",
         ["p084+2", "p085-2"]),
+    28: ("The ship from Smyrna reaches Livorno",
+        "Joseph Halevi defends the priestly blessing and confronts Isaac Nahar with news of the conversion (scans 85–87)",
+        ["p085+2", "p086", "p087-1"]),
+    29: ("Seven clean days for a drop of ink",
+        "Sasportas replies to Joseph Halevi on illness, belief and the framing of the question about the priestly blessing (scans 87–89)",
+        ["p087+1", "p088", "p089-4"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,

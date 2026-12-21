@@ -7,6 +7,7 @@ from oskit import oslib
 INDEX = Path(__file__).resolve().parents[1] / "data" / "index"
 # Brackets select the exact letters to emphasize within a unique phrase.
 MARKS = {
+    (29, 9): "שנת בכה [תבכה]",
     (2, 2): "בשנת [שלומים] לריב",
     (2, 7): 'לשנת [תזכ"ה] ליצירה',
     (3, 10): "הנני [מושיע] שנה",
@@ -59,6 +60,7 @@ def emphasize(key, text, notes):
 
 # Only complete documents with boundaries at paragraph breaks.
 RANGES = {
+    "L45": (27, 1, 28, 5), "L46": (29, 1, 29, 9),
     "L41": (25, 3, 25, 6), "L42": (25, 5, 25, 5),
     "L02": (4, 2, 4, 3), "L12": (3, 15, 3, 15), "L13": (3, 9, 3, 10),
     "L15": (7, 2, 7, 2), "L16": (7, 4, 7, 8), "L17": (4, 6, 5, 3),

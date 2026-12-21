@@ -625,8 +625,22 @@
     "origin": "Livorno",
     "destination": "Hamburg (inferred)",
     "kind": "Letter",
-    "summary": "Halevi distinguishes five explanations of the conversion and describes signing a ruling on the priestly blessing from his sickbed. The letter continues beyond Part 27.",
+    "summary": "Halevi distinguishes five explanations of the conversion and describes signing a ruling on the priestly blessing from his sickbed. He dates the arrival of the ship from Smyrna to 22 Shevat. Signed in Part 28, §5.",
     "part": 27,
     "row": "part-27.html#u1"
+  },
+  {
+    "id": "L46",
+    "sort_key": "1667-03-26",
+    "date_he": "בסדר בעשות א׳ ממצות ה׳ אשר לא תעשינה ואשמו, בכה תבכה (ויקרא תכ״ז)",
+    "date_ce": "20–26 March 1667 (week of Vayikra)",
+    "sender": "Jacob Sasportas",
+    "recipient": "Joseph Halevi",
+    "origin": "Hamburg (inferred)",
+    "destination": "Livorno",
+    "kind": "Reply",
+    "summary": "Sasportas recounts his wife’s illness and challenges the way the Amsterdam question was put to the Livorno academy.",
+    "part": 29,
+    "row": "part-29.html#u1"
   }
 ]
