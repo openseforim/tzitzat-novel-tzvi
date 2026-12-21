@@ -177,6 +177,14 @@ def parse_pages(stems):
                 cur[2] += " " + s
     if para:
         units.append(("p", " ".join(para)))
+    # The signature and the compiler’s voice share a printed line on scan 78.
+    # Keep that physical line intact in the transcription.
+    if "p078-2" in stems:
+        kind, last = units.pop()
+        letter, sep, frame = last.partition(" נשלמה האיגרת")
+        if not sep or not letter.endswith('ע"כ :'):
+            raise ValueError("Check the close of Halevi’s reply on scan 78")
+        units.extend([(kind, letter), ("p", sep.strip() + frame)])
     return units, notes
 
 

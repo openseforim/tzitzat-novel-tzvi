@@ -519,15 +519,15 @@
   },
   {
     "id": "L38",
-    "sort_key": "1666-12-31z",
-    "date_he": "אחרי המרת שבתי צבי",
-    "date_ce": "After the conversion in September 1666, exact date unknown",
+    "sort_key": "1666-11-06",
+    "date_he": "בסדר וקראת את שמו ישמעאל (לך לך, כנראה תכ״ז)",
+    "date_ce": "Probably 31 October–6 November 1666 (week of Lekh Lekha, year inferred)",
     "sender": "Joseph Halevi, in the name of the Venetian sages",
     "recipient": "Hoshea (Joshua) Nantua",
-    "origin": "Via Venice",
+    "origin": "Venice (as signed, writing in the name of the Venetian sages)",
     "destination": "Alexandria (inferred)",
-    "kind": "Reply (opening)",
-    "summary": "Halevi defends doubt, answers Nantua’s numerical arguments and challenges the claims for prophecy in Gaza.",
+    "kind": "Reply",
+    "summary": "Halevi questions the prophets, lists the losses of believers and asks whose martyrs count. Signed in Venice, Part 22, §3.",
     "part": 20,
     "row": "part-20.html#u2"
   }

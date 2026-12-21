@@ -1,7 +1,7 @@
 [
   ["Shabbetai Tzvi", "שבתי צבי", "Support", "The messianic claimant. His circular orders the celebration of the Ninth of Av as his birthday.", [[12,6],[17,3]]],
-  ["Nathan of Gaza", "נתן העזתי", "Support", "Nathan Benjamin names Shabbetai Tzvi as the coming deliverer in his letter to Amsterdam.", [[4,2],[4,3]]],
-  ["Joshua Nantua", "יהושע ננטוא", "Support", "Urges the Livorno community to accept the messianic claims. His name also appears as Hoshea.", [[7,3],[7,6],[19,2]]],
+  ["Nathan of Gaza", "נתן העזתי", "Support", "Nathan Benjamin names Shabbetai Tzvi as the coming deliverer in his letter to Amsterdam.", [[4,2],[4,3],[21,2],[22,1]]],
+  ["Joshua Nantua", "יהושע ננטוא", "Support", "Urges the Livorno community to accept the messianic claims. His name also appears as Hoshea.", [[7,3],[7,6],[19,2],[21,2],[22,3]]],
   ["Isaac Nahar", "יצחק נהר", "Support", "Dates his letter from Amsterdam to the first year of the Messiah’s reign.", [[3,10],[16,4]]],
   ["Raphael Supino", "רפאל סופינו", "Support", "Sasportas calls him the leading believer in Livorno and reproduces his defense of the movement.", [[11,1],[11,3],[11,5]]],
   ["Abraham Yakhini", "אברהם היכיני", "Support", "Sasportas describes him as an ally of Nathan and Shabbetai. The attribution of the Constantinople endorsement is disputed.", [[8,5],[8,8],[10,8]]],
@@ -10,7 +10,7 @@
   ["Moses Gabbai Henriques", "משה גבאי אינריקים", "Support", "Named among the signers of the Keter Torah letter professing belief.", [[16,5],[16,7]]],
   ["Moses Nahar", "משה נהר", "Support", "Named alongside Mussafia and Gabbai Henriques in the academy’s declaration.", [[16,6],[16,7]]],
   ["Jacob Sasportas", "יעקב ששפורטש", "Opposition", "Compiler of the collection. Challenges Nathan’s authority and contests the evidence sent from Constantinople.", [[4,11],[8,9],[10,8]]],
-  ["Joseph Halevi", "יוסף הלוי", "Opposition", "The Livorno rabbi defends his public criticism and denies altering Shalom ben Joseph’s report.", [[4,1],[18,2],[18,3],[20,1]]],
+  ["Joseph Halevi", "יוסף הלוי", "Opposition", "The Livorno rabbi defends his public criticism and denies altering Shalom ben Joseph’s report.", [[4,1],[18,2],[18,3],[20,1],[22,3],[22,4]]],
   ["Aaron Lapapa", "אהרן לפאפא", "Opposition", "Reportedly refused to kiss Shabbetai’s hands and lost his position in Smyrna.", [[3,13],[10,2]]],
   ["Solomon Algazi", "שלמה אלגאזי", "Opposition", "Resisted the abolition of the fast in Smyrna, according to the report reproduced here.", [[3,13],[10,2]]],
   ["Isaac ben Raphael Minano", "יצחק בן רפאל מינאנו", "Opposition", "His signature closes the polemic against Nantua that Sasportas introduces as his own reply.", [[19,2],[19,8]]],
@@ -24,6 +24,8 @@
   ["Abraham Amigo", "אברהם אמיגו", "Disputed or unclear", "Asked to investigate Nathan in Gaza. The request leaves his own judgment open.", [[16,1],[16,3]]],
   ["Abraham Nahar", "אברהם נהר", "Disputed or unclear", "Named in an account of Nathan’s penitential prescriptions. The report gives no declaration of belief by Nahar.", [[3,2],[17,10]]],
   ["David Yitzḥaki", "דוד יצחקי", "Support", "Halevi says that Yitzḥaki urged Livorno to treat belief in the Messiah as binding as belief in the unity of God.", [[20,5]]],
-  ["Mattathias Bloch", "מתתיה בלאך", "Support", "Probably the Bloch listed among Nathan’s companions. Joseph Halevi reports that Mattathias Bloch proclaimed himself a prophet (scan 75).", [[19,6]]],
+  ["Mattathias Bloch", "מתתיה בלאך", "Support", "Probably the Bloch listed among Nathan’s companions. Joseph Halevi reports that Mattathias Bloch proclaimed himself a prophet (scan 75).", [[19,6],[21,2]]],
+  ["Mordecai (elderly visionary)", "מרדכי", "Support", "According to Halevi, Nantua said this elderly man saw a crown of fire above Shabbetai Tzvi. Possibly the Mordecai named with Bloch in Part 19.", [[21,1]]],
+  ["Raphael Joseph", "רפאל יוסף", "Support", "Sasportas describes the Egyptian official as a believer. Halevi quotes a prediction addressed to him by Nathan of Gaza.", [[2,11],[3,1],[21,2]]],
   ["Samuel Primo", "שמואל פרימו", "Support", "Halevi reports that Primo applied divine titles to Shabbetai Tzvi in a letter.", [[20,5]]]
 ]

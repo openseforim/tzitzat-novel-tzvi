@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "Pages 72–104 (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = "Pages 75–104 (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -82,6 +82,12 @@ PARTS = {
     20: ("Joseph Halevi replies to Nantua",
         "The fast turned into a feast, the donkey on the ladder and the prophets of Gaza (scans 72–74)",
         ["p072+4", "p073", "p074"]),
+    21: ("The crown of fire and the cost of belief",
+        "Halevi questions two prophets, tests the prediction of a royal marriage and reckons the losses (scans 75–77)",
+        ["p075", "p076", "p077-1"]),
+    22: ("Whose martyrs will be avenged?",
+        "Halevi on the Maghreb, the resurrection, stories by the fire and Shabbetai’s new name (scans 77–78)",
+        ["p077+1", "p078-2"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,

@@ -1,0 +1,42 @@
+{
+  "a": {
+    "row": 1,
+    "after": "by his faith",
+    "html": "<p><b>Which faith?</b> The initials of <bdi lang=\"he\">צדיק באמונתו יחיה</bdi> spell <bdi lang=\"he\">צבי</bdi>. The initial letters on <a href=\"scans/p075.jpg\">scan 75, lines 16–17</a> are uneven in weight, especially across the line break. Compare the conspicuous use of the same initials in <a href=\"part-08.html#u3\">the Vision of Abraham</a>. Halevi keeps the name in the verse and asks whether its promise now applies to the faith Shabbetai adopted on conversion.</p>"
+  },
+  "b": {
+    "row": 1,
+    "after": "old man named Mordecai",
+    "html": "<p><b>Who was Mordecai?</b> Compare <a href=\"part-19.html#n12\">Bloch and Mordecai in Part 19</a>. In this reply Halevi mentions an elderly visionary and, separately, Mattathias Bloch (§2). He supplies no surname for Mordecai. The crown of fire is Nantua’s report as retold by his opponent.</p>"
+  },
+  "c": {
+    "row": 1,
+    "after": "Saturn has two houses",
+    "html": "<p><b>Shabbetai and Saturn.</b> Both are <bdi lang=\"he\">שבתאי</bdi>. Odessa cites fol. 123. In <a href=\"https://www.sefaria.org/Tikkunei_Zohar.124b\">Tikkunei Zohar 124b</a> the second house is a prison for royal captives in exile. The passage goes on to prescribe a change of name, place and conduct to escape the planet’s influence. Halevi breaks off before that advice. Later in this letter he mocks the change of name (§4).</p>"
+  },
+  "d": {
+    "row": 2,
+    "after": "Mattathias Bloch",
+    "html": "<p><b>The prophet who permitted the fast to be broken.</b> Here the print gives both names, <bdi lang=\"he\">מתתיה בלאך</bdi> (<a href=\"scans/p075.jpg\">scan 75, line 34</a>). This is the evidence for the identification proposed in <a href=\"part-19.html#n12\">Part 19, note 12</a>. Halevi borrows a rule about the force of a permissive ruling to mock the speed with which his opponents accepted one.</p>"
+  },
+  "e": {
+    "row": 2,
+    "after": "a seven-headed serpent in its mouth for a bridle",
+    "html": "<p><b>Two versions of the prediction.</b> In <a href=\"part-02.html#u2\">Part 2, §2</a> the thirteen-year-old daughter of Moses is unnamed, and the lion and serpent accompany the return with the Ten Tribes. Here Halevi quotes a copy sent from Alexandria, names Rebecca, and specifies the fate of the first wife. His objections in §4 depend on these details.</p>"
+  },
+  "f": {
+    "row": 3,
+    "after": "Adam, David, Messiah",
+    "html": "<p><b>The initials of Adam.</b> The print marks <bdi lang=\"he\">א״דם ר״ת אד״ם ד״וד משי״ח</bdi> (<a href=\"scans/p076.jpg\">scan 76, line 16</a>). The initials of the three names are <bdi lang=\"he\">א ד מ</bdi>, with final mem in <bdi lang=\"he\">אדם</bdi>. This is the writer’s explicit expansion.</p>"
+  },
+  "g": {
+    "row": 4,
+    "after": "the festival of Atzeret",
+    "html": "<p><b>The Amsterdam letter.</b> Compare <a href=\"part-04.html#u2\">Nathan’s proclamation</a>. Halevi imagines a prophet having to give both the current and the future name of the man for whom a congregation is about to pray.</p>"
+  },
+  "h": {
+    "row": 4,
+    "after": "loss of earnings and humiliation",
+    "html": "<p><b>The missing fifth payment.</b> <a href=\"https://www.sefaria.org/Bava_Kamma.83b\">Bava Kamma 83b</a> lists five heads of compensation for injury. Halevi singles out four with quotation marks on <a href=\"scans/p076.jpg\">scan 76</a> and <a href=\"scans/p077.jpg\">scan 77</a> — <bdi lang=\"he\">נז״ק, צע״ר, שב״ת, בש״ת</bdi>. He skips medical expenses (<bdi lang=\"he\">ריפוי</bdi>). The omitted term returns in another form in the closing curse, “May there be no healing (<bdi lang=\"he\">רפואה</bdi>) for your wound.”</p>"
+  }
+}
