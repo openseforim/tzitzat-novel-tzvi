@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "From leaf 40a onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = "From leaf 41b onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -97,6 +97,12 @@ PARTS = {
     25: ("We all went astray",
         "Smyrna retracts its support, encloses the Constantinople letter and orders Tire to fast (scans 81–82)",
         ["p081+1", "p082-3"]),
+    26: ("The fast in North Africa and the blessing in Amsterdam",
+        "Who kept the Ninth of Av? A dispute over the weekly priestly blessing and two cantors who changed the tense of redemption (scans 82–84)",
+        ["p082+3", "p083", "p084-2"]),
+    27: ("Five explanations for the conversion",
+        "Joseph Halevi reports from Livorno on the rival accounts and how his colleagues obtained his signature (scans 84–85)",
+        ["p084+2", "p085-2"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,

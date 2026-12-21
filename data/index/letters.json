@@ -586,5 +586,47 @@
     "summary": "The signers report Nathan’s examination and oath, deny ever accepting his claims and threaten to have the ringleaders brought to Constantinople in chains.",
     "part": 25,
     "row": "part-25.html#u5"
+  },
+  {
+    "id": "L43",
+    "sort_key": "1667-07-31",
+    "date_he": "תשעה באב תכ״ז (נדחה)",
+    "date_ce": "31 July 1667 (date of the postponed fast)",
+    "sender": "Jacob Sasportas",
+    "recipient": "Readers of the dossier",
+    "origin": "North Africa (places reported)",
+    "destination": "",
+    "kind": "Report",
+    "summary": "Sasportas contrasts partial observance in Salé and Algiers with feasting in Marrakesh and Safi.",
+    "part": 26,
+    "row": "part-26.html#u1"
+  },
+  {
+    "id": "L44",
+    "sort_key": "1667-08-01",
+    "date_he": "",
+    "date_ce": "Undated retrospective account after the retraction at Smyrna",
+    "sender": "Jacob Sasportas",
+    "recipient": "Readers of the dossier",
+    "origin": "Amsterdam (events reported)",
+    "destination": "",
+    "kind": "Report",
+    "summary": "The weekly priestly blessing divides Amsterdam. Sasportas summarizes the questions sent to him and to Venice and refers readers to Ohel Yaʿakov §§68 and 71.",
+    "part": 26,
+    "row": "part-26.html#u2"
+  },
+  {
+    "id": "L45",
+    "sort_key": "1667-02-19",
+    "date_he": "בסדר שלם ישלם המבעיר את הבערה (משפטים, כנראה תכ״ז)",
+    "date_ce": "Probably 13–19 February 1667 (week of Mishpatim, year inferred)",
+    "sender": "Joseph Halevi",
+    "recipient": "Jacob Sasportas",
+    "origin": "Livorno",
+    "destination": "Hamburg (inferred)",
+    "kind": "Letter",
+    "summary": "Halevi distinguishes five explanations of the conversion and describes signing a ruling on the priestly blessing from his sickbed. The letter continues beyond Part 27.",
+    "part": 27,
+    "row": "part-27.html#u1"
   }
 ]

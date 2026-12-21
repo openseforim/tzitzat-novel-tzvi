@@ -1,0 +1,42 @@
+{
+  "a": {
+    "after": "Tripoli, Algiers and Salé",
+    "html": "<p>The first place is uncertain. Compare the indistinct name on <a href=\"scans/p082.jpg\">scan 82</a> with טראב״אליס on <a href=\"scans/p085.jpg\">scan 85</a>. Sasportas distinguishes fasting from observing all five restrictions, one of which concerns footwear.</p>",
+    "row": 1
+  },
+  "b": {
+    "after": "a crippled gazelle",
+    "html": "<p><b>The gazelle.</b> The Odessa print puts quotation marks inside <bdi lang=\"he\">צ״בי</bdi>, making Shabbetai Tzvi’s name stand out in the word for gazelle. The injured gazelle and the young birds occur together in <a href=\"https://www.sefaria.org/Mishnah_Bava_Metzia.1.4\">Mishnah Bava Metzia 1:4</a>. They are examples of game a person can catch.</p>",
+    "row": 2
+  },
+  "c": {
+    "after": "with a wicked man’s conversion, hope perished",
+    "html": "<p><b>A new proverb.</b> Proverbs 11:7 has <bdi lang=\"he\">במות אדם רשע תאבד תקוה</bdi>, “When a wicked man dies, hope perishes.” Sasportas substitutes <bdi lang=\"he\">בהמרת</bdi>, “at the conversion of,” for “at the death of,” and casts the verb in the past.</p>",
+    "row": 2
+  },
+  "d": {
+    "after": "Rabbi Meir found a pomegranate and ate its contents",
+    "html": "<p><b>The peel.</b> The omitted words tell how Rabbi Meir threw away the peel. He took what was valuable from his teacher Elisha ben Avuyah even after the latter abandoned rabbinic teaching. The Amsterdam defense treats the blessing as the fruit one may keep.</p>",
+    "row": 3
+  },
+  "e": {
+    "after": "He has sent at the end of days!",
+    "html": "<p><b>Changing the tense.</b> In <i>Yigdal</i> the cantor drops the initial yod of ישלח, turning “he will send” into שלח, “he has sent.” His colleague makes the same change in the song for Elijah, יבוא to בא. Both turn a promise into news.</p>",
+    "row": 4
+  },
+  "f": {
+    "after": "only some of them came back to the truth",
+    "html": "<p>The print puts both לא and אלא in parentheses. With them the sentence says “only some returned,” without them “some returned.”</p>",
+    "row": 5
+  },
+  "g": {
+    "after": "when they say to them",
+    "html": "<p><b>The call to the priests.</b> The question is who must act first. Does the congregation have a duty to call on the priests to bless them, or is the priests’ obligation conditional on being called? Compare <a href=\"https://www.sefaria.org/Onkelos_Numbers.6.23\">Onkelos to Numbers 6:23</a>.</p>",
+    "row": 5
+  },
+  "h": {
+    "row": 5,
+    "after": "before they have attained understanding",
+    "html": "<p>The last word, apparently להבנה, is difficult to read at the right edge of <a href=\"scans/p084.jpg\">scan 84</a>. The criticism concerns scholars issuing rulings prematurely.</p>"
+  }
+}
