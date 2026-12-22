@@ -3,7 +3,7 @@
 SHORT = "Sasportas, Kitzur Tzitzat Novel Tzvi"
 TITLE_HE = "קצור ציצת נובל צבי"
 TITLE_HTML = "Jacob Sasportas, <i>Kitzur Tzitzat Novel Tzvi</i>"
-SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters and reports against Shabbetai Tzvi, with an English translation"
+SUBTITLE = "The Withered Flower of Tzvi (abridged, 1665–1668): letters and reports against Shabbetai Tzvi, with an English translation"
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
