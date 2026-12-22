@@ -64,7 +64,7 @@ def build(root: Path, docs: Path, C):
         corr_items.append(f'<li><b>{e(sender)}</b> ({len(items)}): {links}</li>')
 
     page = oslib.HEAD.format(title=f"Letters & correspondents — {C.SHORT}") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Letters &amp; correspondents · <a href="names.html">People</a></span></nav>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Letters &amp; correspondents · <a href="names.html">People</a> · <a href="wordplay.html">Wordplay</a></span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>Letters &amp; correspondents</h1>
 <p class="sub">Chronological index of letters, dispatches, and replies across Parts 1–{max(C.PARTS)} (1665–1667)</p>
