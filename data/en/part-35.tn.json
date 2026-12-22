@@ -1,0 +1,37 @@
+{
+  "a": {
+    "after": "a pricking thorn",
+    "html": "<p>The print marks לקו״ץ, “thorn,” with gershayim. With “as his name is, so is he” this appears to be a play on the surname Cardozo and the Spanish <i>cardo</i>, thistle.</p>",
+    "row": 1
+  },
+  "b": {
+    "after": "in profane [*ḥol*] soil",
+    "html": "<p>The argument turns on three words of similar sound: מחולל, “wounded” or “profaned,” חול, “profane,” and חלל, “slain.” <i>Tikkunei Zohar</i> explains the verse of the Faithful Shepherd, Moses, who “became profane” (אתעביד חול) for the people’s sake. Sasportas answers with חלל רשע, “wicked one slain,” from <a href=\"https://www.sefaria.org/Ezekiel.21.30\">Ezekiel 21:30</a>.</p>",
+    "row": 1
+  },
+  "c": {
+    "after": "only a defective light",
+    "html": "<p>The print marks מאר״ת. Written without <i>vav</i>, מארת, “lights,” can also be read as “curse.” <a href=\"https://www.sefaria.org/Rashi_on_Genesis.1.14\">Rashi on Genesis 1:14</a> makes the same point about the defective spelling. The pun answers Cardozo’s claim to have seen “the lights of prophecy.”</p>",
+    "row": 1
+  },
+  "d": {
+    "after": "in the Gemara that she was natural ground",
+    "html": "<p>Hebrew קרקע עולם. In <a href=\"https://www.sefaria.org/Sanhedrin.74b\">Sanhedrin 74b</a> Abaye explains why Esther was not obliged to give up her life: she was passive, like the ground that is tilled. Tosafot there discuss how far this reason extends to forbidden relations.</p>",
+    "row": 1
+  },
+  "e": {
+    "after": "by a bitter conversion",
+    "html": "<p>A play on sound, המרה מרה (<i>hamarah marah</i>).</p>",
+    "row": 1
+  },
+  "f": {
+    "after": "Behold, your savior has come",
+    "html": "<p>Sasportas quotes this letter of Nathan more fully in <a href=\"part-04.html#u3\">Part 4</a>, where he argues that the words “Thus says the Lord” make Nathan a false prophet. Here they refute Cardozo’s claim that Nathan never used them.</p>",
+    "row": 3
+  },
+  "g": {
+    "after": "the wonder of Hushai the Archite at David",
+    "html": "<p>In <a href=\"https://www.sefaria.org/Sanhedrin.107a\">Sanhedrin 107a</a> David, fleeing from Absalom, wishes to worship an idol, and Hushai asks him, “Shall they say that a king like you worships idols?” The preceding sentence of the epistle echoes his question.</p>",
+    "row": 3
+  }
+}

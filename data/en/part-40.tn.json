@@ -1,0 +1,57 @@
+{
+  "a": {
+    "row": 1,
+    "after": "in his prayer book",
+    "html": "<p>In this heading (<a href=\"scans/p106.jpg\">scan 106</a>) the Odessa print sets <bdi lang=\"he\">יעב\"ץ</bdi> and <bdi lang=\"he\">מגדל עוז</bdi> in larger type than the words around them. The larger type marks the author and the title. The Odessa publisher speaks here.</p>"
+  },
+  "b": {
+    "row": 4,
+    "after": "in a driven gazelle",
+    "html": "<p>The print marks <bdi lang=\"he\">צב\"י</bdi>, “gazelle”, which is also the name Tzvi. The words <bdi lang=\"he\">שבת\"אי הצ\"ר פר\"א אדם</bdi> are marked in the same way: Shabbetai is “the foe” (<bdi lang=\"he\">הצר</bdi>) and “a wild ass of a man”, the description of Ishmael in Genesis 16:12.</p>"
+  },
+  "c": {
+    "row": 4,
+    "after": "the one who tears loose",
+    "html": "<p>Two ways of killing an animal that are not valid slaughter. The second verb, <bdi lang=\"he\">עקר</bdi>, also means to uproot.</p>"
+  },
+  "d": {
+    "row": 4,
+    "after": "incited Israel and led them astray",
+    "html": "<p>The words are those of the charge against Jesus in <a href=\"https://www.sefaria.org/Sanhedrin.43a\">Sanhedrin 43a</a>. The burned dish in the first extract likewise recalls <a href=\"https://www.sefaria.org/Berakhot.17b\">Berakhot 17b</a>, where Jesus is the example.</p>"
+  },
+  "e": {
+    "row": 5,
+    "after": "Ḥemdat ha-Yamim",
+    "html": "<p>The title <bdi lang=\"he\">חמדת הימים</bdi> stands in large square type at the start of a new paragraph, in the middle of the sentence and of the parenthesis (<a href=\"scans/p106.jpg\">scan 106</a>). The type marks the title of the book under attack.</p>"
+  },
+  "f": {
+    "row": 7,
+    "after": "The first concerns the book",
+    "html": "<p>The print abbreviates the title as <bdi lang=\"he\">ס\"חה</bdi> and later <bdi lang=\"he\">סח\"ה</bdi>, for <bdi lang=\"he\">ספר חמדת הימים</bdi>. The attribution to Nathan of Gaza is Emden’s. Only the first of the “two things” is copied here.</p>"
+  },
+  "g": {
+    "row": 7,
+    "after": "the numerical value of the filling of",
+    "html": "<p>The “filling” is the name with its letters spelled out, <bdi lang=\"he\">שין דלת יוד</bdi>: 360 + 434 + 20 = 814, the same as <bdi lang=\"he\">שבתי צבי</bdi> (712 + 102). See <a href=\"part-07.html#u6\">Nantua’s letter</a> and <a href=\"part-19.html#u5\">the reply to this calculation</a>.</p>"
+  },
+  "h": {
+    "row": 7,
+    "after": "opens his mouth without measure",
+    "html": "<p><bdi lang=\"he\">לבע\"ל פעור פיו לבלי חק</bdi> runs two verses together. <bdi lang=\"he\">פעור</bdi> is both the name Peor and “opened wide”.</p>"
+  },
+  "i": {
+    "row": 7,
+    "after": "the fool climbs down",
+    "html": "<p>A run of puns on <bdi lang=\"he\">שדי</bdi>, Shaddai: <bdi lang=\"he\">שד</bdi>, “demon”, and <bdi lang=\"he\">שוד</bdi>, “destruction”, as in Isaiah 13:6. The Talmud’s <bdi lang=\"he\">מטפס ועולה מטפס ויורד</bdi>, “climbs up and climbs down”, is spelled with <bdi lang=\"he\">ש</bdi> and marked <bdi lang=\"he\">מטפ\"ש</bdi>, so that it suggests <bdi lang=\"he\">טיפש</bdi>, “fool”.</p>"
+  },
+  "j": {
+    "row": 8,
+    "after": "I hereby make known in the gate of the many",
+    "html": "<p>The Hebrew <bdi lang=\"he\">שער</bdi> means both “gate” and “title page”. Grünspan’s partner on the title page is Abraham Joshua Heschel Barsky.</p>"
+  },
+  "k": {
+    "row": 8,
+    "after": "Meir Grünspan",
+    "html": "<p>The signature <bdi lang=\"he\">מאיר גרינשפאן</bdi> is in larger type than the rest of the note (<a href=\"scans/p107.jpg\">scan 107</a>).</p>"
+  }
+}

@@ -7,6 +7,7 @@ from oskit import oslib
 INDEX = Path(__file__).resolve().parents[1] / "data" / "index"
 # Brackets select the exact letters to emphasize within a unique phrase.
 MARKS = {
+    (38, 4): 'בני אדם [כז"ב] בני איש',
     (31, 5): "שנת ונקדשתי [בתוך] בני ישראל",
     (29, 9): "שנת בכה [תבכה]",
     (2, 2): "בשנת [שלומים] לריב",
@@ -61,6 +62,7 @@ def emphasize(key, text, notes):
 
 # Only complete documents with boundaries at paragraph breaks.
 RANGES = {
+    "L51": (33, 2, 38, 4),
     "L48": (30, 7, 30, 7), "L49": (31, 1, 31, 5), "L50": (31, 7, 31, 8),
     "L45": (27, 1, 28, 5), "L46": (29, 1, 29, 9),
     "L41": (25, 3, 25, 6), "L42": (25, 5, 25, 5),
@@ -130,7 +132,7 @@ def names_page(docs, config):
     page = oslib.HEAD.format(title=f"People — {config.SHORT}") + f"""
 <header class="chapter"><nav class="crumb"><span><a href="index.html">All parts</a> ·
 <a href="letters.html">Letters &amp; correspondents</a></span></nav><h1>People in the correspondence</h1>
-<p class="sub">Selected figures in Parts 1–{max(config.PARTS)} · 1665–67</p></header>
+<p class="sub">Selected figures in Parts 1–{max(config.PARTS)} · 1665–70</p></header>
 <article style="max-width:48rem;margin:auto;padding:1rem;line-height:1.65">
 <p>How did people respond to Shabbetai Tzvi’s claims? Each entry describes the position taken or
 reported in the passages cited. A name on a disputed letter alone cannot establish allegiance.

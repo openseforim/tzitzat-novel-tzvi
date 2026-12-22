@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "From leaf 45a onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = ""
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -115,6 +115,33 @@ PARTS = {
     31: ("The judges of Constantinople write to Venice",
         "The ban on spreading Nathan’s claims, a Venetian court’s certification and two brothers divided over the Messiah (scans 91–92)",
         ["p091+2", "p092-6"]),
+    32: ("The prophet who saw Elijah",
+        "Shabbetai Raphael, a young disciple of Nathan, is tested in Frankfurt and Amsterdam and calls on Sasportas in Hamburg (scans 92–93)",
+        ["p092+6", "p093-1"]),
+    33: ("Sasportas writes to the communities of the Maghreb",
+        "The epistle against the abolition of the Ninth of Av opens with a lament and examines Nathan’s first letter (scans 93–95)",
+        ["p093+1", "p094", "p095-3"]),
+    34: ("Good within and bad without",
+        "Sasportas answers the claim that the Messiah had to convert, and the testimony of a disciple in Livorno (scans 95–97)",
+        ["p095+3", "p096", "p097-1"]),
+    35: ("The physician of Tripoli",
+        "Sasportas takes apart Cardozo’s argument that all Israel must first be forced converts (scans 97–99)",
+        ["p097+1", "p098", "p099-1"]),
+    36: ("Can the Ninth of Av be abolished?",
+        "Shabbetai Tzvi’s deeds from Smyrna to Adrianople, and what the Talmud allowed Rabbi Judah the Prince (scans 99–100)",
+        ["p099+1", "p100-2"]),
+    37: ("If the flame has caught the cedars",
+        "Sasportas calls on Marrakesh, Fez, Tetuan, Salé and their neighbors, community by community (scans 100–102)",
+        ["p100+2", "p101", "p102-1"]),
+    38: ("The end of the epistle to the Maghreb",
+        "Nathan the wanderer, Shabbetai Raphael’s cures and lawsuit, and a warning not to force the end (scans 102–103)",
+        ["p102+1", "p103-3"]),
+    39: ("Four camps in Salé",
+        "Aaron ha-Sab‘uni reports from Morocco, letters vanish on the way to Amsterdam, and Meldola closes his abridgement (scans 103–106)",
+        ["p103+3", "p104", "p105", "p106-2"]),
+    40: ("Jacob Emden on the book Ḥemdat Yamim",
+        "Two passages from Emden’s prayer book, the story of the teacher from Lithuania, and the publisher’s last word (scans 106–107)",
+        ["p106+2", "p107"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,
@@ -165,7 +192,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Jacob Sasportas (c. 1610–1698)",
     "source_lang": "Hebrew",
-    "status_label": f"In progress · Parts 1–{max(PARTS)}",
+    "status_label": f"Complete · the whole Odessa 1867 print, {max(PARTS)} parts",
     "start": "part-01.html",
     "start_label": "Jacob Emden's introduction",
     "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",

@@ -1,0 +1,77 @@
+{
+  "a": {
+    "after": "There in Fez they decreed a decree of",
+    "html": "<p>The marked word <bdi lang=\"he\">נח״ש</bdi> is an acronym for three grades of ban, <i>niddui, ḥerem, shammata</i>, and also means “snake”. The next paragraph uses both senses with Ecclesiastes 10:8.</p>",
+    "row": 1
+  },
+  "b": {
+    "after": "and it is not their cry but their abolition",
+    "html": "<p>The letter of Aaron ha-Sab‘uni begins here and ends with his name in the sixth paragraph. It bears no date. The writer reports the New Moon of Av as recent news, in the year of the expulsion from Oran. Sasportas places the affair in 5429, so the letter belongs to the summer of 1669.</p>",
+    "row": 2
+  },
+  "c": {
+    "after": "wrote that they should not be abolished",
+    "html": "<p>The print has only the abbreviation <bdi lang=\"he\">הא״ח</bdi>, usually <bdi lang=\"he\">אורח חיים</bdi>, a part of the <i>Tur</i> and of the <i>Shulḥan Arukh</i>. The older code <bdi lang=\"he\">אורחות חיים</bdi> is also possible. The passage has not been located.</p>",
+    "row": 2
+  },
+  "d": {
+    "after": "it went up and complained",
+    "html": "<p>The small letter is the <i>yod</i> of “he shall not multiply wives” (Deuteronomy 17:17). It complained to God that Solomon was annulling it (<a href=\"https://www.sefaria.org/Shemot_Rabbah.6.1\">Exodus Rabbah 6:1</a>). The large <i>tav</i> is probably that of <bdi lang=\"he\">תסור</bdi>, “you shall turn aside”. <i>Yod</i> is the smallest letter in form, and <i>tav</i> is the largest in number.</p>",
+    "row": 3
+  },
+  "e": {
+    "after": "his coin has not yet gone out",
+    "html": "<p>That is, he has not become known. Genesis Rabbah uses the image for Abraham, whose coin “went out in the world” (<a href=\"https://www.sefaria.org/Bereshit_Rabbah.39.11\">39:11</a>).</p>",
+    "row": 3
+  },
+  "f": {
+    "after": "reapers of the field",
+    "row": 3,
+    "html": "<p>The Aramaic <bdi lang=\"he\">מחצדי חקלא</bdi> is an expression of the Zohar for those to whom its secrets are entrusted. The <i>Idra Rabba</i> opens with the lament that “the reapers of the field are few”.</p>"
+  },
+  "g": {
+    "after": "shall not see the consolation of Zion",
+    "html": "<p>This inverts the Talmud. There it is the person who does not mourn for Jerusalem who will not see its joy (<a href=\"https://www.sefaria.org/Taanit.30b\">Ta‘anit 30b</a>).</p>",
+    "row": 3
+  },
+  "h": {
+    "after": "and turned aside after gain",
+    "html": "<p>The print has <bdi lang=\"he\">הבצעו״ן</bdi> in place of the biblical <bdi lang=\"he\">הבצע</bdi>, with a mark inside the word. The text does not explain the change.</p>",
+    "row": 4
+  },
+  "i": {
+    "after": "I wrote to the judges of the city of Fez",
+    "row": 4,
+    "html": "<p>The print runs two words together, <bdi lang=\"he\">מתאפי״ס</bdi>. They are read here as <bdi lang=\"he\">מתא פי״ס</bdi>, “the city of Fez”, with the Aramaic word for a town.</p>"
+  },
+  "j": {
+    "after": "‘For the leader, upon",
+    "html": "<p>The psalms of distress and supplication are replaced by royal psalms. The last title is not certain. Psalm 45, a song for a king, opens with these words, and so does Psalm 69, a lament.</p>",
+    "row": 5
+  },
+  "k": {
+    "after": "the adversary Shabbetai Tzvi",
+    "html": "<p>A play on words. The marked <bdi lang=\"he\">הבע״ל</bdi> completes “the prophets of the Baal” and, with the next word, begins <bdi lang=\"he\">בעל דבר</bdi>, “adversary”.</p>",
+    "row": 6
+  },
+  "l": {
+    "after": "it would be revealed and known",
+    "html": "<p>The verb is feminine and refers to the deliverance of Shabbetai Tzvi. The wording about the end of the year and the New Year is awkward in the Hebrew. If both refer to the same season, “this year” is 5433 [1672/3], later than the letter of Sivan 5430 reported just before.</p>",
+    "row": 6
+  },
+  "m": {
+    "after": "(The words of the copyist.)",
+    "row": 6,
+    "html": "<p>Meldola’s label stands in parentheses in the print, before the words “I did not wish to dwell”. The preceding sentence already speaks of “the author” in the third person, in a parenthesis of its own, so his voice may begin there.</p>"
+  },
+  "n": {
+    "after": "today in the year 5497",
+    "html": "<p>The scan reads <bdi lang=\"he\">הת״צז</bdi>, 400 + 90 + 7 = 497. The <i>tzadi</i> and the <i>zayin</i> touch on <a href=\"scans/p105.jpg\">scan 105</a>. The year suits Meldola’s edition of 1737.</p>",
+    "row": 6
+  },
+  "o": {
+    "after": "With this I shall put an end to the",
+    "html": "<p>Odessa sets the title, <bdi lang=\"he\">לקצור ציצת נובל צבי</bdi>, in square type within the paragraph on <a href=\"scans/p106.jpg\">scan 106</a>. The type marks the name of the book.</p>",
+    "row": 6
+  }
+}

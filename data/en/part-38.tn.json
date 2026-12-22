@@ -1,0 +1,57 @@
+{
+  "a": {
+    "after": "his madness and his confusion availed him",
+    "html": "<p>The Talmud reports three versions of a saying about an elderly rabbi: his myrtle branch, his folly or his method availed him (<a href=\"https://www.sefaria.org/Ketubot.17a\">Ketubot 17a</a>). Sasportas uses two of them, method (<bdi lang=\"he\">שיטה</bdi>) and folly (<bdi lang=\"he\">שטות</bdi>). The print marks a further word, <bdi lang=\"he\">ושבו״שיה</bdi>, “and his confusion”. “The madman would not profit” likewise alters “the sinner would profit”, <bdi lang=\"he\">חוטא נשכר</bdi>.</p>",
+    "row": 1
+  },
+  "b": {
+    "after": "to his gods",
+    "html": "<p>The words <bdi lang=\"he\">לאהליו לאלהיו</bdi> stand side by side. A midrash reads “to his gods” in place of “to his tents” in this verse (<a href=\"https://www.sefaria.org/Yalkut_Shimoni_on_Nach.106.1\">Yalkut Shimoni on Nach 106:1</a>).</p>",
+    "row": 2
+  },
+  "c": {
+    "after": "His name was like his master’s name",
+    "html": "<p>The story of Shabbetai Raphael is told first, at greater length, in <a href=\"part-32.html\">Part 32</a>.</p>",
+    "row": 2
+  },
+  "d": {
+    "row": 2,
+    "after": "in a book of adjurations",
+    "html": "<p>In <a href=\"part-32.html\">Part 32</a> the printed work is a pamphlet on ritual slaughter, whose author tells of conversations with Elijah.</p>"
+  },
+  "e": {
+    "after": "of the past year 5428",
+    "html": "<p>The year is printed <bdi lang=\"he\">חת״ך</bdi>, 8 + 400 + 20 = 428, an unusual order of the letters. The civil dates are the intermediate days of that Sukkot and the eve of the preceding Yom Kippur. In <a href=\"part-32.html\">Part 32</a> the congregation waits until the festival has passed before putting him out.</p>",
+    "row": 2
+  },
+  "f": {
+    "row": 2,
+    "after": "from a village within the bounds of the city",
+    "html": "<p>Altona, according to <a href=\"part-32.html\">Part 32</a>.</p>"
+  },
+  "g": {
+    "after": "the science of lines",
+    "html": "<p>The Hebrew is <bdi lang=\"he\">חכמת השירטוט</bdi>. It may mean palmistry or divination by drawn lines. The text does not say which.</p>",
+    "row": 2
+  },
+  "h": {
+    "after": "take up the trade of others",
+    "html": "<p>A play on <bdi lang=\"he\">אמונות</bdi>, beliefs, and <bdi lang=\"he\">אומנות</bdi>, trade.</p>",
+    "row": 2
+  },
+  "i": {
+    "after": "in conversion like his companions",
+    "html": "<p>A play on <bdi lang=\"he\">מרה</bdi>, bitter, and <bdi lang=\"he\">המרה</bdi>, conversion.</p>",
+    "row": 2
+  },
+  "j": {
+    "after": "in the precious garments of Nimrod",
+    "html": "<p>Nimrod wore the garments God had made for Adam and Eve, and Esau coveted them (<a href=\"https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.24\">Pirkei DeRabbi Eliezer 24</a>). “Precious garments” is the term for Esau’s clothes in Genesis 27:15. The print marks the name <bdi lang=\"he\">נמר״וד</bdi>, from the root “to rebel”, which the sentence before uses twice.</p>",
+    "row": 3
+  },
+  "k": {
+    "after": "by the minor of the minor reckoning",
+    "html": "<p><b>The date.</b> Odessa sets <bdi lang=\"he\">כז״ב</bdi>, “falsehood”, in square type on <a href=\"scans/p103.jpg\">scan 103</a>. Its letters give 20 + 7 + 2 = 29. The “minor of the minor reckoning” omits the hundreds as well as the thousands, hence 5429. The New Moon of Ḥeshvan 5429 fell on Friday and Sabbath, 30 Tishri and 1 Ḥeshvan (5 and 6 October 1668), and that Sabbath was the Sabbath of Noah. The Friday is therefore 5 October 1668, or 25 September by the old calendar.</p>",
+    "row": 4
+  }
+}

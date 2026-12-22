@@ -1,0 +1,32 @@
+{
+  "a": {
+    "row": 1,
+    "after": "from the city of Morea",
+    "html": "<p>The print calls <bdi lang=\"he\">מוריאה</bdi> a city here and a land in <a href=\"part-38.html\">Part 38</a>. Morea is the usual name of the Peloponnese.</p>"
+  },
+  "b": {
+    "row": 1,
+    "after": "There he heard that in Porto Ferraio",
+    "html": "<p>The print has <bdi lang=\"he\">פר\"טו פיר\"אז</bdi>, which appears to be Portoferraio on the island of Elba. The identification rests on the sound of the name only.</p>"
+  },
+  "c": {
+    "row": 1,
+    "after": "the ruling on the priestly blessing",
+    "html": "<p>Sasportas’s exchange with David de Mercado is reported in <a href=\"part-26.html\">Part 26</a>.</p>"
+  },
+  "d": {
+    "row": 1,
+    "after": "The holy congregation of the Sephardim",
+    "html": "<p>The <i>Ma‘amad</i> (<bdi lang=\"he\">המעמד</bdi>) was the governing board of the Sephardic congregation.</p>"
+  },
+  "e": {
+    "row": 1,
+    "after": "on the eve of Sukkot",
+    "html": "<p>Sukkot of 5428, October 1667. In <a href=\"part-38.html\">Part 38</a> Sasportas writes that Raphael had reached Amsterdam on the eve of Yom Kippur (27 September 1667) and was expelled on the intermediate days of Sukkot, not after the festival.</p>"
+  },
+  "f": {
+    "row": 1,
+    "after": "threw a stone at Mercury",
+    "html": "<p>Throwing a stone was the way of worshiping Mercury (<a href=\"https://www.sefaria.org/Sanhedrin.60b\">Sanhedrin 60b</a>). According to <a href=\"https://www.sefaria.org/Chullin.133a\">Chullin 133a</a>, one who teaches an unworthy pupil is like one who throws a stone at Mercury. His teachers did so without knowing what he was.</p>"
+  }
+}

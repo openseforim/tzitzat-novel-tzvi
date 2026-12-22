@@ -67,7 +67,7 @@ def build(root: Path, docs: Path, C):
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Letters &amp; correspondents · <a href="names.html">People</a></span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>Letters &amp; correspondents</h1>
-<p class="sub">Chronological index of letters, dispatches, and replies across Parts 1–{max(C.PARTS)} (1665–1667)</p>
+<p class="sub">Chronological index of letters, dispatches, and replies across Parts 1–{max(C.PARTS)} (1665–1670)</p>
 <details class="about"><summary>About this index</summary>
 <p class="meta">{len(entries)} dated and embedded documents indexed across Parts 1–{max(C.PARTS)}. Dates follow the
 Jewish calendar. Paragraph ranges link to the first and last paragraphs of selected complete documents. Other links lead to a report, introduction or passage containing the document.</p>

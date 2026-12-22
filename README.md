@@ -5,7 +5,7 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/)**
 
-- **Status:** In progress · Parts 1–31
+- **Status:** Complete · the whole Odessa 1867 print, 40 parts
 - **Cite:** Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tzitzat-novel-tzvi/>. DOI: [10.5281/zenodo.25419212](https://doi.org/10.5281/zenodo.25419212)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/tzitzat-novel-tzvi/issues) on this repository.
 <!-- end of top block -->
@@ -45,10 +45,18 @@ Rabbi Jacob Sasportas (c. 1610–1698) kept a contemporary dossier of letters, r
 | 29 | [Seven clean days for a drop of ink](https://openseforim.org/tzitzat-novel-tzvi/part-29.html) | `p087+1`–`p089-4` | 9 bilingual units |
 | 30 | [Nathan of Gaza and the river of Rome](https://openseforim.org/tzitzat-novel-tzvi/part-30.html) | `p089+4`–`p091-2` | 8 bilingual units |
 | 31 | [The judges of Constantinople write to Venice](https://openseforim.org/tzitzat-novel-tzvi/part-31.html) | `p091+2`–`p092-6` | 10 bilingual units |
+| 32 | [The prophet who saw Elijah](https://openseforim.org/tzitzat-novel-tzvi/part-32.html) | `p092+6`–`p093-1` | 1 bilingual unit |
+| 33 | [Sasportas writes to the communities of the Maghreb](https://openseforim.org/tzitzat-novel-tzvi/part-33.html) | `p093+1`–`p095-3` | 5 bilingual units |
+| 34 | [Good within and bad without](https://openseforim.org/tzitzat-novel-tzvi/part-34.html) | `p095+3`–`p097-1` | 4 bilingual units |
+| 35 | [The physician of Tripoli](https://openseforim.org/tzitzat-novel-tzvi/part-35.html) | `p097+1`–`p099-1` | 3 bilingual units |
+| 36 | [Can the Ninth of Av be abolished?](https://openseforim.org/tzitzat-novel-tzvi/part-36.html) | `p099+1`–`p100-2` | 3 bilingual units |
+| 37 | [If the flame has caught the cedars](https://openseforim.org/tzitzat-novel-tzvi/part-37.html) | `p100+2`–`p102-1` | 1 bilingual unit |
+| 38 | [The end of the epistle to the Maghreb](https://openseforim.org/tzitzat-novel-tzvi/part-38.html) | `p102+1`–`p103-3` | 4 bilingual units |
+| 39 | [Four camps in Salé](https://openseforim.org/tzitzat-novel-tzvi/part-39.html) | `p103+3`–`p106-2` | 7 bilingual units |
+| 40 | [Jacob Emden on the book Ḥemdat Yamim](https://openseforim.org/tzitzat-novel-tzvi/part-40.html) | `p106+2`–`p107` | 8 bilingual units |
 
-The reader includes Parts 1–31, with 245 bilingual units, 50 entries in [Letters & Correspondents](https://openseforim.org/tzitzat-novel-tzvi/letters.html) and 81 entries in [People](https://openseforim.org/tzitzat-novel-tzvi/names.html).
+The reader is complete: Parts 1–40, with 272 bilingual units, 55 entries in [Letters & Correspondents](https://openseforim.org/tzitzat-novel-tzvi/letters.html) and 91 entries in [People](https://openseforim.org/tzitzat-novel-tzvi/names.html).
 
-Part 26 resumes at `p082+3` (40a), beginning וידע כל איש ישראל. The rest of the Hebrew page has been transcribed for the continuation. The passage continues on scan 83.
 
 ## Sources
 
