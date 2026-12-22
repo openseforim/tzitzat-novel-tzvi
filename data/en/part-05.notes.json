@@ -28,14 +28,10 @@
     "note": "On p. 10a, line 3, printed וללא (\"and without\" / \"lest\"), apparently a misprint for ולולא or ושלא (\"and lest I enlarge\")."
   },
   "8": {
-    "he": "שבת\"י לב\"י ... לבי",
-    "note": "On p. 10a (p024), lines 30, 31, 34, and 35 print שבת\"י לב\"י / שבת\"י לבי / במלת לב\"י / לבי (with ל for צ), typesetting errors for צב\"י / צבי (Shabbetai Tzvi); line 32 prints ר\"ת צבי."
-  },
-  "9": {
     "he": "במלוי של ע\"ב לבד שהוא כמנין בן כוזיבא",
     "note": "The filling letters of the 72-letter expansion of the Tetragrammaton (יוד הי ויו הי) sum to 46 (וד י יו י = 10 + 10 + 16 + 10), which is the gematria of כוזיבא (20 + 6 + 7 + 10 + 2 + 1 = 46), whereas בן כוזיבא sums to 98."
   },
-  "10": {
+  "9": {
     "he": "א' שנה",
     "note": "On p. 10b, line 3, printed א' שנה (\"one year\"), possibly a misprint for מ' שנה (\"forty years\") in the pseudo-apocalyptic source."
   }

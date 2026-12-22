@@ -32,14 +32,10 @@
     "note": "Printed באמונה א' קדושה ('in one holy faith,' or א' as an abbreviation/print slip for הקדושה, 'the holy faith')."
   },
   "9": {
-    "he": "שבת\"י לב\"י ... שבתא\"י לב\"י",
-    "note": "On p. 13a (p030), lines 2, 3, 6, 9, and 21 print שבת\"י לב\"י / שבתא\"י לב\"י / בתיבת לב\"י (with ל for צ), typesetting errors for צב\"י (Shabbetai Tzvi); line 6 prints ר\"ת צבי."
-  },
-  "10": {
-    "he": "בתיבת לב\"י נוטריקון ב\"ן יו\"ד שעולה ע\"ב",
+    "he": "בתיבת צב\"י נוטריקון ב\"ן יו\"ד שעולה ע\"ב",
     "note": "Printed ב\"ן יו\"ד ('ben yod', gematria 52 + 20 = 72, ע\"ב); the derivation as a notarikon of צב\"י is obscure or truncated in transmission."
   },
-  "11": {
+  "10": {
     "he": "בל\"אך",
     "note": "Printed בל\"אך after 'Mattathias Ashkenazi,' apparently a variant or misprint for בלא\"א ('son of my lord, my father') or a similar patronymic/honorific abbreviation."
   }
