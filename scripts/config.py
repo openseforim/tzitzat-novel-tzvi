@@ -7,7 +7,7 @@ SUBTITLE = "The Withered Flower of the Gazelle (abridged, 1665–1668): letters 
 EDITION = "Odessa 1867"
 SCAN_NAME = "the HathiTrust scan (Harvard copy)"
 NOTES_HEAD = "Jacob Emden's notes (Altona 1757)"
-REST = "From leaf 43b onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
+REST = "From leaf 45a onward (further correspondence and reports, and Jacob Emden’s closing excerpts)"
 
 HATHI_ID = "hvd.hwmqgn"
 HATHI_CATALOG = "https://catalog.hathitrust.org/Record/011562861"
@@ -109,6 +109,12 @@ PARTS = {
     29: ("Seven clean days for a drop of ink",
         "Sasportas replies to Joseph Halevi on illness, belief and the framing of the question about the priestly blessing (scans 87–89)",
         ["p087+1", "p088", "p089-4"]),
+    30: ("Nathan of Gaza and the river of Rome",
+        "From Salonika to Corfu and Venice, a copied letter and Nathan’s Aramaic account of his mission to Rome (scans 89–91)",
+        ["p089+4", "p090", "p091-2"]),
+    31: ("The judges of Constantinople write to Venice",
+        "The ban on spreading Nathan’s claims, a Venetian court’s certification and two brothers divided over the Messiah (scans 91–92)",
+        ["p091+2", "p092-6"]),
 }
 
 ABOUT = """Rabbi Jacob Sasportas (c. 1610–1698), born in Oran and serving as rabbi in Hamburg, London, Amsterdam,

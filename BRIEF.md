@@ -126,5 +126,5 @@ Use *Ra‘aya Meheimna* for רעיא מהימנא. Render kabbalistic קליפה
 - Use Support, Opposition, Caution or inquiry, or Disputed or unclear. Identify whose judgment is being reported. A disputed signature alone does not establish allegiance. Describe changes over time, particularly before and after the conversion, and retain links to both stages.
 - Verify the evidence links on `names.html` and test English and Hebrew search. Check all three features after rebuilding. Confirm that the text and sentence alignment survive the changes and that published pages and downloads contain the corrected readings.
 
-### Resume after Part 29
-Part 30 starts at `p089+4`, ונחזור לענין המומר, following Sasportas’s signature. Only a locator for the first line after the break is present. Complete p089 from the scan. L45 and L46 close on scans 87 and 89 respectively. Emden’s note beginning on p085 ends with the short line at upper right on p086, included in p085 for the reader.
+### Resume after Part 31
+Part 32 starts at `p092+6`, וכמו שג״כ בא נביא אחד, the report of Shabbetai Raphael. The last two blocks of p092 are transcribed and unpublished. Check them against the scan again as the second runs into p093. L47 is reported indirectly, L48 is Nathan’s circular, L49 the Constantinople reply and L50 the Venetian certification. The two glosses in Part 30 are numbered locally on each Hebrew page.

@@ -642,5 +642,61 @@
     "summary": "Sasportas recounts his wife’s illness and challenges the way the Amsterdam question was put to the Livorno academy.",
     "part": 29,
     "row": "part-29.html#u1"
+  },
+  {
+    "id": "L47",
+    "sort_key": "1668-03-01",
+    "date_he": "",
+    "date_ce": "Undated, before the visit to Venice",
+    "sender": "Nathan of Gaza",
+    "recipient": "Shabbetai Tzvi’s brother",
+    "origin": "Corfu (reported)",
+    "destination": "Unknown",
+    "kind": "Letter reported in narrative",
+    "summary": "A skeptic obtained a copy. Abraham de Sousa forwarded it from Amsterdam to Sasportas.",
+    "part": 30,
+    "row": "part-30.html#u4"
+  },
+  {
+    "id": "L48",
+    "sort_key": "1668-04-01",
+    "date_he": "",
+    "date_ce": "Undated, after the visit to Rome",
+    "sender": "Nathan of Gaza",
+    "recipient": "His followers everywhere",
+    "origin": "Livorno (inferred)",
+    "destination": "Multiple communities",
+    "kind": "Circular",
+    "summary": "Nathan, calling himself Benjamin, describes a battle in the depths and a mission in the great guilty city.",
+    "part": 30,
+    "row": "part-30.html#u7"
+  },
+  {
+    "id": "L49",
+    "sort_key": "1668-04-12",
+    "date_he": "אייר תכ״ח",
+    "date_ce": "12 April–10 May 1668",
+    "sender": "Thirteen rabbis of Constantinople",
+    "recipient": "Judges and leaders of Venice",
+    "origin": "Constantinople",
+    "destination": "Venice",
+    "kind": "Reply",
+    "summary": "The signers reject Nathan’s claims and report deaths from the mortifications. A certified copy reached Amsterdam.",
+    "part": 31,
+    "row": "part-31.html#u1"
+  },
+  {
+    "id": "L50",
+    "sort_key": "1668-05-10",
+    "date_he": "",
+    "date_ce": "Undated, after receipt of L49",
+    "sender": "Jacob Halevi, Solomon Ḥai Saraval and Moses Zacuto",
+    "recipient": "Readers of the copy",
+    "origin": "Venice",
+    "destination": "Amsterdam (copy)",
+    "kind": "Certification",
+    "summary": "Three judges certify the transcription and the handwriting of the original signatures.",
+    "part": 31,
+    "row": "part-31.html#u7"
   }
 ]
