@@ -60,8 +60,20 @@ Tetuan, Meknes, Tadla. All names: `data/index/people.json`.
   inquiry, Support followed by opposition, Disputed or unclear. Say whose judgement it is; a signature that is disputed
   proves nothing.
 
+## Chronograms, gematria and wordplay (`data/index/wordplay.json`)
+
+- One entry for each occurrence: dates inside words, numerical arguments, acrostics, puns, and quotations that are changed on purpose; also
+  unmarked ones. Not ordinary abbreviations or unchanged citations. The same device in several letters keeps one `id` and `gloss`.
+- Copy an entry of the same kind. Exact words of the print (`he`), part, row, scan (the right side of a page break), the note (`tn-a`, `n3`
+  or ""), speaker of the words, position (Support, Opposition, Other), print signal, confidence. The explanation must be clear by
+  itself. Source: label and Sefaria path.
+- Numbers: `calc` (Hebrew terms, `|` between equal sums), `value`, and for a date the full `year`. Say what is left out or added. A sum that
+  does not come out: calculate the printed spelling, and give the claimed total apart. Acrostics: the gloss ends with the name.
+- The build makes `wordplay.html` and `wordplay.csv` and stops when a text, scan, note or sum is wrong, or when a place of `MARKS` or
+  `ACROSTICS` has no entry.
+
 ## After a correction
 
 1. `py -3.13 -I -m oskit.pagework check . NN` (from this folder).
 2. The build says which rows "changed since aligned": align them again (`scripts/seg_align.py`, commands at its head).
-3. `py -3.13 -I scripts/build_site.py`; look at the page, the lettered notes, `letters.html` and `names.html`.
+3. `py -3.13 -I scripts/build_site.py`; look at the page, the lettered notes, `letters.html`, `names.html` and `wordplay.html`.

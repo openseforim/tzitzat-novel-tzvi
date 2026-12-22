@@ -78,3 +78,7 @@ Texts and translation: [CC BY-SA 4.0](LICENSE).
 ## For developers
 
 The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
+
+## Chronograms, Gematria & Wordplay
+
+[Browse the index](https://openseforim.org/tzitzat-novel-tzvi/wordplay.html) or [download the UTF-8 CSV](https://openseforim.org/tzitzat-novel-tzvi/wordplay.csv). The reader build checks and publishes the reviewed occurrences in `data/index/wordplay.json`. See `BRIEF.md` for the editorial workflow.

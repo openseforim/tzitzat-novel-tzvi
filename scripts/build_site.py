@@ -19,6 +19,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import editorial
+import wordplay
 import config as C  # noqa: E402
 from oskit import cite, oslib  # noqa: E402
 
@@ -48,7 +49,7 @@ def fmt_he(text, stem_for_calls):
 
 
 def toc_html():
-    link = ('<p class="about-link"><a href="letters.html">Letters &amp; correspondents</a> · <a href="names.html">People by position →</a></p>\n'
+    link = ('<p class="about-link"><a href="letters.html">Letters &amp; correspondents</a> · <a href="names.html">People by position</a> · <a href="wordplay.html">Wordplay →</a></p>\n'
             if (ROOT / "data" / "index" / "letters.json").exists() else "")
     return link + oslib.toc_parts(PARTS, C.REST)
 
@@ -270,7 +271,7 @@ def part_page(num):
     tn_rows = "\n".join(f'<li id="tn-{k}"><a href="#tnref-{k}">{k}</a> {tn_html(v)}</li>' for k, v in tn.items())
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num} · <a href="letters.html">Letters</a> · <a href="names.html">People</a></span></nav>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num} · <a href="letters.html">Letters</a> · <a href="names.html">People</a> · <a href="wordplay.html">Wordplay</a></span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>{e(title)}</h1>
 <p class="sub">{e(subtitle)}</p>
@@ -310,6 +311,7 @@ def main():
     background_page()
     letters_page()
     editorial.names_page(DOCS, C)
+    wordplay.build(DOCS, C, parse_pages)
     work_json()
 
 

@@ -1,0 +1,60 @@
+<header class="chapter">
+<nav class="crumb"><span><a href="index.html">All parts</a> · <a href="letters.html">Letters</a> · <a href="names.html">People</a></span></nav>
+<h1>Chronograms, Gematria &amp; Wordplay</h1>
+<p class="sub"><bdi lang="he">פרטי שנים, גימטריות ומשחקי מילים</bdi> · Parts 1–@last</p></header>
+<main class="prose" id="wordplay">
+<style>
+#wordplay{max-width:46rem;margin:auto;padding:0 1rem 4rem}
+#wordplay p{margin:.45rem 0;text-indent:0}
+#wordplay form{display:flex;flex-wrap:wrap;gap:.45rem;margin:1em 0}
+#wordplay :is(select,input,button){font:inherit;font-size:.9em;color:inherit;background:transparent;border:1px solid #998c77;border-radius:.35rem;padding:.4em;min-width:0;max-width:100%}
+#wordplay select{flex:1 1 12rem}#wordplay input{width:100%}
+#wordplay article{border-top:1px solid #998c77;margin-top:1.3rem;padding-top:1rem;scroll-margin-top:5rem}
+#wordplay article:target{border-top:4px solid #b78b38}
+#wordplay h2{margin:.1rem 0 .7rem;text-align:start;font-size:1.28em}
+#wordplay h2 a{text-decoration:none}
+#wordplay .hit+.hit{border-top:1px dotted #998c77;margin-top:1em;padding-top:.7em}
+#wordplay .sample{display:block;font-size:1.36em;line-height:1.6;text-align:right}
+#wordplay mark{background:#dda73247;color:inherit;font-weight:bold}
+#wordplay :is(.sum,.meta,small,details){font-size:.91em}
+#wordplay .meta{opacity:.85}
+#wordplay [hidden]{display:none}
+#wordplay summary,#wordplay button{cursor:pointer}
+</style>
+<p>Follow a name, a date or a verse from one letter to another. Try <a href="#nosha">נושע</a>, <a href="#tzvi">the initials of Tzvi</a> or the rival readings of <a href="#shaddai">814</a> and <a href="#lying-spirit">“a lying spirit.”</a></p>
+<details><summary>Editorial method and open scholarship</summary>
+<p>This index records identified devices in reading order, including deliberate changes to quotations. Ordinary abbreviations and straightforward citations are outside its scope. Voice and position refer to the passage, including quoted material. Other includes ambiguous and uncommitted uses. Print signals describe Odessa. They cannot establish authorial intent. Confidence concerns the interpretation.</p>
+<p>Highlighting shows counted letters or initials. Sums use ordinary letter values, including for final forms. Compare the transcription with the calculation below it for spelling changes. Chronograms omit five thousands unless indicated. The civil years span the Hebrew year.</p>
+<ul><li><a href="https://www.mdpi.com/2077-1444/11/10/489">Idan Breier, “Glory to the Righteous One” (2020)</a> examines opposing uses of biblical verses in Sabbatean polemic.</li>
+<li><a href="https://liebes.huji.ac.il/files/tsidqat.pdf#page=15">Yehuda Liebes, חדשות לשאלת הגר״א והשבתאות</a> discusses the Habakkuk initials and the value 102 shared by צבי and אמונה. The latter is a scholarly parallel.</li>
+<li><a href="https://www.sothebys.com/en/auctions/ecatalogue/2010/important-judaica-n08691/lot.158.html">Amsterdam Haftarot, 1666, catalogue description</a> records the same נושע chronogram from Deuteronomy 33:29.</li>
+<li><a href="https://github.com/openseforim/tzitzat-novel-tzvi/issues/2">Research in progress on Job 38–39</a></li></ul></details>
+<form id="lookup" hidden><input type="search" aria-label="Search wordplay" placeholder="Search Hebrew, English, a verse or a number">@filters<button type="reset">Clear</button></form>
+<div><span aria-live="polite" id="matches">@count</span> · <a href="wordplay.csv" download>Download full CSV</a></div>
+@cards
+</main>
+<script>
+(()=>{
+ const form=document.querySelector('#lookup'), q=form.querySelector('input'), cards=[...document.querySelectorAll('#wordplay article')];
+ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0591-\u05c7\u0300-\u036f"'׳״’]/g,'');
+ const items=cards.map(card=>[card,[...card.querySelectorAll('.hit')].map(hit=>[hit,norm(card.querySelector('h2').textContent+' '+hit.textContent)])]);
+ function filter(){
+  let count=0, entries=0;
+  const term=norm(q.value.trim()), fields=[...form.querySelectorAll('select')].filter(f=>f.value);
+  for(const [card,hits] of items){
+   const start=count;
+   for(const [hit,t] of hits){
+    hit.hidden=!t.includes(term)||fields.some(f=>hit.dataset[f.name]!==f.value);
+    if(!hit.hidden)count++;
+   }
+   card.hidden=count===start;
+   if(!card.hidden)entries++;
+  }
+  document.querySelector('#matches').textContent=count+' occurrence'+(count===1?'':'s')+' in '+entries+(entries===1?' entry':' entries');
+ }
+ form.hidden=false;
+ form.oninput=filter;
+ form.onreset=()=>setTimeout(filter,0);
+ window.addEventListener('hashchange',()=>{const el=document.getElementById(location.hash.slice(1));if(el?.hidden&&cards.includes(el)){form.reset();filter();el.scrollIntoView()}});
+})();
+</script></body></html>

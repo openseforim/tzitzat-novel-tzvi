@@ -131,7 +131,7 @@ def names_page(docs, config):
         sections.append(f'<section id="group{i}"><h2>{stance}</h2><ul>{"".join(groups[stance])}</ul></section>')
     page = oslib.HEAD.format(title=f"People — {config.SHORT}") + f"""
 <header class="chapter"><nav class="crumb"><span><a href="index.html">All parts</a> ·
-<a href="letters.html">Letters &amp; correspondents</a></span></nav><h1>People in the correspondence</h1>
+<a href="letters.html">Letters &amp; correspondents</a> · <a href="wordplay.html">Wordplay</a></span></nav><h1>People in the correspondence</h1>
 <p class="sub">Selected figures in Parts 1–{max(config.PARTS)} · 1665–70</p></header>
 <article style="max-width:48rem;margin:auto;padding:1rem;line-height:1.65">
 <p>How did people respond to Shabbetai Tzvi’s claims? Each entry describes the position taken or
